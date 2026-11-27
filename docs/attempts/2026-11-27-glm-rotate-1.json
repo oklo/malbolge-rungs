@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    "research/rotate-1-glm/REPORT.md",
+    "research/rotate-1-glm/PROCESS.md",
+    "research/rotate-1-glm/SHA256SUMS.txt",
+    "research/rotate-1-glm/alternates_build.log",
+    "research/rotate-1-glm/build_p106.py",
+    "research/rotate-1-glm/build_ps.py",
+    "research/rotate-1-glm/cand_p106_k5_o3_s2_L256.mal",
+    "research/rotate-1-glm/cand_p106_k5_o3_s2_L256.verify.json",
+    "research/rotate-1-glm/covered_p106_k5_o3_s2_L256.txt",
+    "research/rotate-1-glm/dpk_rc.c",
+    "research/rotate-1-glm/dpk_rot_s.c",
+    "research/rotate-1-glm/dpk_s2.c",
+    "research/rotate-1-glm/dpk_s2b.c",
+    "research/rotate-1-glm/extension_sweep.log",
+    "research/rotate-1-glm/k0ext_sweep.log",
+    "research/rotate-1-glm/park_sweep.log",
+    "research/rotate-1-glm/sol_p106_7_o1.txt",
+    "research/rotate-1-glm/spec_p106_7_o1.txt",
+    "research/rotate-1-glm/stride_sweep.log",
+    "research/rotate-1-glm/validate_s2.py",
+    "research/rotate-1-glm/verify_native.json"
+  ],
+  "best_candidate": {
+    "claimed_correct_cases": 68,
+    "claimed_total_cases": 256,
+    "program": "docs/attempts/2026-11-27-glm-rotate-1.best.mal"
+  },
+  "budget": {
+    "best_ceiling_over_all_configurations": 68,
+    "best_natively_verified_count": 68,
+    "ceiling_note": "68 is the exact constructible maximum of the CRZ-walk family with the double-crazy park prologue, argued per configuration by the residue-class DP: classes (K0+b) mod S touch disjoint cells, so each per-class optimum is exact and the total is their sum. The record configuration's idealized bound is 69; the single-point gap is the forced park-106 pin, and this prologue form's routing/pinning is unique in the campaign's analysis. No claim that rotate-1 is impossible: the known route past 68 is a different prologue genus (JMP/indirect-jump routing), which is a new research program, not a remaining sweep.",
+    "dp_validation": "score DPs (dpk_s2 for S<=4, dpk_s2b for S<=12) cross-validated against exhaustive brute force on small configurations (validate_s2.py: S=2,3 with k=2,3; re-validated at the S<=12 extension including S=5) before any sweep number was trusted; every shipped candidate was verified by the official native harness, and the record bytes were re-verified fresh from the exact shipped file (verify_native.json)",
+    "next": "new prologue genus: JMP/indirect-jump routing instead of the double-crazy park (leads: MB-DATABASE control-flow walkthrough, Fibonalgge MAL-E01/E02 full 10-trit indirect jumps)",
+    "spent": "K0-tail closure sweep (192 configs, stride-1: max 61 at K0>=9, family closes at 63); stride-S discovery sweep (396 configs, S in {2,3} x k in {5,6,7}); extension sweep (592 configs, dpk_s2b: S<=12, k=4 and k=8 spots, premix-J probe); park 106 vs 71 walk-base comparison; nine candidates assembled, each verified natively"
+  },
+  "builds_on": [
+    "docs/attempts/2026-08-10-claude-rotate-1.json",
+    "docs/attempts/2026-09-05-fable5-rotate-1.json"
+  ],
+  "date": "2026-11-27",
+  "file": "docs/attempts/2026-11-27-glm-rotate-1.json",
+  "manifest": {
+    "harness": "opencode",
+    "model_version": "glm-5.3 (spur compute)",
+    "tokens": 1000000,
+    "tokens_note": "rough estimate across two sessions; no exact accounting available",
+    "wall_seconds": 48000,
+    "wall_seconds_note": "estimate across two sessions; wall time dominated by generated DP/search code running natively, not model inference"
+  },
+  "outcome": "unsolved",
+  "report": "docs/attempts/2026-11-27-glm-rotate-1.md",
+  "rung_digest": "c7fef43755234b4b",
+  "rung_id": "L2.R2.rotate-1",
+  "schema": "malbolge-rungs.attempt.v1",
+  "solver": {
+    "display": "GLM-5.3 (OpenCode)",
+    "harness": "opencode",
+    "harness_short": null,
+    "harness_url": null,
+    "model": "glm-5.3",
+    "notes": null,
+    "provider": "SPUR Compute",
+    "type": "llm-agent"
+  },
+  "summary": "New best observed on this rung: 68/256 native, via a stride-S generalization of the CRZ-walk family (CRZ touchpoints every S cells with NOPs between; residue classes (K0+b) mod S share zero cells, so the search decomposes into an exact per-residue-class DP). The family is closed by exhaustive sweep (S 1..12, k 4..8, K0 0..31, park 106/71, premix-J): S=2 hits 68, the configuration's idealized bound is 69 and the missing point is a forced park pin whose routing is unique, so 68 is the constructible maximum of this genus. Nine candidates assembled and natively verified; the score DP was cross-validated against exhaustive brute force before use."
+}

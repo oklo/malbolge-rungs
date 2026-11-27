@@ -1,0 +1,5 @@
+park=106 k=5 K0=5 S=3 L=256 dp=66/256 model=66/256 -> /tmp/opencode/work/rotate-1-fable5/cand_p106_k5_o5_s3_L256.mal
+park=71 k=5 K0=3 S=2 L=256 dp=66/256 model=66/256 -> /tmp/opencode/work/rotate-1-fable5/cand_p71_k5_o3_s2_L256.mal
+park=106 k=5 K0=1 S=3 L=256 dp=65/256 model=65/256 -> /tmp/opencode/work/rotate-1-fable5/cand_p106_k5_o1_s3_L256.mal
+park=106 k=7 K0=8 S=2 L=256 dp=64/256 model=64/256 -> /tmp/opencode/work/rotate-1-fable5/cand_p106_k7_o8_s2_L256.mal
+park=106 k=7 K0=1 S=2 L=256 dp=64/256 model=64/256 -> /tmp/opencode/work/rotate-1-fable5/cand_p106_k7_o1_s2_L256.mal

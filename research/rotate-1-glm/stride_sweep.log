@@ -1,0 +1,1356 @@
+S=2 kind=p71   class r=0 rows=121 best=30
+  class r=1 rows=122 best=30
+k=7 K0=1 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=p106   class r=0 rows=121 best=32
+  class r=1 rows=122 best=32
+k=7 K0=1 S=2 L=256 J=0 best=64/256 tail=excluded
+S=2 kind=np106   class r=0 rows=121 best=32
+  class r=1 rows=122 best=33
+k=7 K0=1 S=2 L=256 J=0 best=65/256 tail=excluded
+S=2 kind=idl   class r=0 rows=121 best=32
+  class r=1 rows=122 best=33
+k=7 K0=1 S=2 L=256 J=0 best=65/256 tail=excluded
+S=2 kind=p71   class r=0 rows=121 best=28
+  class r=1 rows=121 best=29
+k=7 K0=2 S=2 L=256 J=0 best=57/256 tail=excluded
+S=2 kind=p106   class r=0 rows=121 best=30
+  class r=1 rows=121 best=30
+k=7 K0=2 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=np106   class r=0 rows=121 best=30
+  class r=1 rows=121 best=31
+k=7 K0=2 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=idl   class r=0 rows=121 best=30
+  class r=1 rows=121 best=31
+k=7 K0=2 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=p71   class r=0 rows=120 best=28
+  class r=1 rows=121 best=28
+k=7 K0=3 S=2 L=256 J=0 best=56/256 tail=excluded
+S=2 kind=p106   class r=0 rows=120 best=29
+  class r=1 rows=121 best=29
+k=7 K0=3 S=2 L=256 J=0 best=58/256 tail=excluded
+S=2 kind=np106   class r=0 rows=120 best=30
+  class r=1 rows=121 best=30
+k=7 K0=3 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=idl   class r=0 rows=120 best=30
+  class r=1 rows=121 best=30
+k=7 K0=3 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=p71   class r=0 rows=120 best=29
+  class r=1 rows=120 best=31
+k=7 K0=4 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=p106   class r=0 rows=120 best=31
+  class r=1 rows=120 best=33
+k=7 K0=4 S=2 L=256 J=0 best=64/256 tail=excluded
+S=2 kind=np106   class r=0 rows=120 best=32
+  class r=1 rows=120 best=33
+k=7 K0=4 S=2 L=256 J=0 best=65/256 tail=excluded
+S=2 kind=idl   class r=0 rows=120 best=32
+  class r=1 rows=120 best=33
+k=7 K0=4 S=2 L=256 J=0 best=65/256 tail=excluded
+S=2 kind=p71   class r=0 rows=119 best=25
+  class r=1 rows=120 best=25
+k=7 K0=5 S=2 L=256 J=0 best=50/256 tail=excluded
+S=2 kind=p106   class r=0 rows=119 best=28
+  class r=1 rows=120 best=28
+k=7 K0=5 S=2 L=256 J=0 best=56/256 tail=excluded
+S=2 kind=np106   class r=0 rows=119 best=28
+  class r=1 rows=120 best=28
+k=7 K0=5 S=2 L=256 J=0 best=56/256 tail=excluded
+S=2 kind=idl   class r=0 rows=119 best=28
+  class r=1 rows=120 best=28
+k=7 K0=5 S=2 L=256 J=0 best=56/256 tail=excluded
+S=2 kind=p71   class r=0 rows=119 best=27
+  class r=1 rows=119 best=28
+k=7 K0=6 S=2 L=256 J=0 best=55/256 tail=excluded
+S=2 kind=p106   class r=0 rows=119 best=30
+  class r=1 rows=119 best=31
+k=7 K0=6 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=np106   class r=0 rows=119 best=30
+  class r=1 rows=119 best=31
+k=7 K0=6 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=idl   class r=0 rows=119 best=30
+  class r=1 rows=119 best=31
+k=7 K0=6 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=p71   class r=0 rows=118 best=28
+  class r=1 rows=119 best=25
+k=7 K0=7 S=2 L=256 J=0 best=53/256 tail=excluded
+S=2 kind=p106   class r=0 rows=118 best=31
+  class r=1 rows=119 best=28
+k=7 K0=7 S=2 L=256 J=0 best=59/256 tail=excluded
+S=2 kind=np106   class r=0 rows=118 best=31
+  class r=1 rows=119 best=28
+k=7 K0=7 S=2 L=256 J=0 best=59/256 tail=excluded
+S=2 kind=idl   class r=0 rows=118 best=31
+  class r=1 rows=119 best=28
+k=7 K0=7 S=2 L=256 J=0 best=59/256 tail=excluded
+S=2 kind=p71   class r=0 rows=118 best=29
+  class r=1 rows=118 best=26
+k=7 K0=8 S=2 L=256 J=0 best=55/256 tail=excluded
+S=2 kind=p106   class r=0 rows=118 best=33
+  class r=1 rows=118 best=31
+k=7 K0=8 S=2 L=256 J=0 best=64/256 tail=excluded
+S=2 kind=np106   class r=0 rows=118 best=34
+  class r=1 rows=118 best=31
+k=7 K0=8 S=2 L=256 J=0 best=65/256 tail=excluded
+S=2 kind=idl   class r=0 rows=118 best=34
+  class r=1 rows=118 best=31
+k=7 K0=8 S=2 L=256 J=0 best=65/256 tail=excluded
+S=2 kind=p71   class r=0 rows=117 best=25
+  class r=1 rows=118 best=26
+k=7 K0=9 S=2 L=256 J=0 best=51/256 tail=excluded
+S=2 kind=p106   class r=0 rows=117 best=28
+  class r=1 rows=118 best=29
+k=7 K0=9 S=2 L=256 J=0 best=57/256 tail=excluded
+S=2 kind=np106   class r=0 rows=117 best=28
+  class r=1 rows=118 best=30
+k=7 K0=9 S=2 L=256 J=0 best=58/256 tail=excluded
+S=2 kind=idl   class r=0 rows=117 best=28
+  class r=1 rows=118 best=30
+k=7 K0=9 S=2 L=256 J=0 best=58/256 tail=excluded
+S=2 kind=p71   class r=0 rows=117 best=25
+  class r=1 rows=117 best=27
+k=7 K0=10 S=2 L=256 J=0 best=52/256 tail=excluded
+S=2 kind=p106   class r=0 rows=117 best=30
+  class r=1 rows=117 best=30
+k=7 K0=10 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=np106   class r=0 rows=117 best=30
+  class r=1 rows=117 best=30
+k=7 K0=10 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=idl   class r=0 rows=117 best=30
+  class r=1 rows=117 best=30
+k=7 K0=10 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=p71   class r=0 rows=116 best=26
+  class r=1 rows=117 best=26
+k=7 K0=11 S=2 L=256 J=0 best=52/256 tail=excluded
+S=2 kind=p106   class r=0 rows=116 best=29
+  class r=1 rows=117 best=31
+k=7 K0=11 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=np106   class r=0 rows=116 best=29
+  class r=1 rows=117 best=31
+k=7 K0=11 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=idl   class r=0 rows=116 best=29
+  class r=1 rows=117 best=31
+k=7 K0=11 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=p71   class r=0 rows=116 best=26
+  class r=1 rows=116 best=28
+k=7 K0=12 S=2 L=256 J=0 best=54/256 tail=excluded
+S=2 kind=p106   class r=0 rows=116 best=29
+  class r=1 rows=116 best=31
+k=7 K0=12 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=np106   class r=0 rows=116 best=30
+  class r=1 rows=116 best=31
+k=7 K0=12 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=idl   class r=0 rows=116 best=30
+  class r=1 rows=116 best=31
+k=7 K0=12 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=p71   class r=0 rows=115 best=25
+  class r=1 rows=116 best=26
+k=7 K0=13 S=2 L=256 J=0 best=51/256 tail=excluded
+S=2 kind=p106   class r=0 rows=115 best=28
+  class r=1 rows=116 best=29
+k=7 K0=13 S=2 L=256 J=0 best=57/256 tail=excluded
+S=2 kind=np106   class r=0 rows=115 best=28
+  class r=1 rows=116 best=29
+k=7 K0=13 S=2 L=256 J=0 best=57/256 tail=excluded
+S=2 kind=idl   class r=0 rows=115 best=28
+  class r=1 rows=116 best=29
+k=7 K0=13 S=2 L=256 J=0 best=57/256 tail=excluded
+S=2 kind=p71   class r=0 rows=115 best=26
+  class r=1 rows=115 best=28
+k=7 K0=14 S=2 L=256 J=0 best=54/256 tail=excluded
+S=2 kind=p106   class r=0 rows=115 best=29
+  class r=1 rows=115 best=31
+k=7 K0=14 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=np106   class r=0 rows=115 best=30
+  class r=1 rows=115 best=31
+k=7 K0=14 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=idl   class r=0 rows=115 best=30
+  class r=1 rows=115 best=31
+k=7 K0=14 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=p71   class r=0 rows=114 best=28
+  class r=1 rows=115 best=28
+k=7 K0=15 S=2 L=256 J=0 best=56/256 tail=excluded
+S=2 kind=p106   class r=0 rows=114 best=30
+  class r=1 rows=115 best=33
+k=7 K0=15 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=np106   class r=0 rows=114 best=33
+  class r=1 rows=115 best=33
+k=7 K0=15 S=2 L=256 J=0 best=66/256 tail=excluded
+S=2 kind=idl   class r=0 rows=114 best=33
+  class r=1 rows=115 best=33
+k=7 K0=15 S=2 L=256 J=0 best=66/256 tail=excluded
+S=2 kind=p71   class r=0 rows=114 best=28
+  class r=1 rows=114 best=25
+k=7 K0=16 S=2 L=256 J=0 best=53/256 tail=excluded
+S=2 kind=p106   class r=0 rows=114 best=29
+  class r=1 rows=114 best=27
+k=7 K0=16 S=2 L=256 J=0 best=56/256 tail=excluded
+S=2 kind=np106   class r=0 rows=114 best=30
+  class r=1 rows=114 best=27
+k=7 K0=16 S=2 L=256 J=0 best=57/256 tail=excluded
+S=2 kind=idl   class r=0 rows=114 best=30
+  class r=1 rows=114 best=27
+k=7 K0=16 S=2 L=256 J=0 best=57/256 tail=excluded
+S=2 kind=p71   class r=0 rows=113 best=26
+  class r=1 rows=114 best=31
+k=7 K0=17 S=2 L=256 J=0 best=57/256 tail=excluded
+S=2 kind=p106   class r=0 rows=113 best=29
+  class r=1 rows=114 best=33
+k=7 K0=17 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=np106   class r=0 rows=113 best=31
+  class r=1 rows=114 best=33
+k=7 K0=17 S=2 L=256 J=0 best=64/256 tail=excluded
+S=2 kind=idl   class r=0 rows=113 best=31
+  class r=1 rows=114 best=33
+k=7 K0=17 S=2 L=256 J=0 best=64/256 tail=excluded
+S=2 kind=p71   class r=0 rows=122 best=20
+  class r=1 rows=123 best=22
+k=6 K0=1 S=2 L=256 J=0 best=42/256 tail=excluded
+S=2 kind=p106   class r=0 rows=122 best=20
+  class r=1 rows=123 best=22
+k=6 K0=1 S=2 L=256 J=0 best=42/256 tail=excluded
+S=2 kind=np106   class r=0 rows=122 best=21
+  class r=1 rows=123 best=22
+k=6 K0=1 S=2 L=256 J=0 best=43/256 tail=excluded
+S=2 kind=idl   class r=0 rows=122 best=21
+  class r=1 rows=123 best=22
+k=6 K0=1 S=2 L=256 J=0 best=43/256 tail=excluded
+S=2 kind=p71   class r=0 rows=122 best=19
+  class r=1 rows=122 best=21
+k=6 K0=2 S=2 L=256 J=0 best=40/256 tail=excluded
+S=2 kind=p106   class r=0 rows=122 best=19
+  class r=1 rows=122 best=21
+k=6 K0=2 S=2 L=256 J=0 best=40/256 tail=excluded
+S=2 kind=np106   class r=0 rows=122 best=20
+  class r=1 rows=122 best=21
+k=6 K0=2 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=idl   class r=0 rows=122 best=20
+  class r=1 rows=122 best=21
+k=6 K0=2 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=p71   class r=0 rows=121 best=19
+  class r=1 rows=122 best=22
+k=6 K0=3 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=p106   class r=0 rows=121 best=19
+  class r=1 rows=122 best=22
+k=6 K0=3 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=np106   class r=0 rows=121 best=20
+  class r=1 rows=122 best=22
+k=6 K0=3 S=2 L=256 J=0 best=42/256 tail=excluded
+S=2 kind=idl   class r=0 rows=121 best=20
+  class r=1 rows=122 best=22
+k=6 K0=3 S=2 L=256 J=0 best=42/256 tail=excluded
+S=2 kind=p71   class r=0 rows=121 best=21
+  class r=1 rows=121 best=20
+k=6 K0=4 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=p106   class r=0 rows=121 best=21
+  class r=1 rows=121 best=20
+k=6 K0=4 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=np106   class r=0 rows=121 best=22
+  class r=1 rows=121 best=20
+k=6 K0=4 S=2 L=256 J=0 best=42/256 tail=excluded
+S=2 kind=idl   class r=0 rows=121 best=22
+  class r=1 rows=121 best=20
+k=6 K0=4 S=2 L=256 J=0 best=42/256 tail=excluded
+S=2 kind=p71   class r=0 rows=120 best=20
+  class r=1 rows=121 best=21
+k=6 K0=5 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=p106   class r=0 rows=120 best=20
+  class r=1 rows=121 best=21
+k=6 K0=5 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=np106   class r=0 rows=120 best=20
+  class r=1 rows=121 best=21
+k=6 K0=5 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=idl   class r=0 rows=120 best=20
+  class r=1 rows=121 best=21
+k=6 K0=5 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=p71   class r=0 rows=120 best=20
+  class r=1 rows=120 best=21
+k=6 K0=6 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=p106   class r=0 rows=120 best=20
+  class r=1 rows=120 best=21
+k=6 K0=6 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=np106   class r=0 rows=120 best=20
+  class r=1 rows=120 best=21
+k=6 K0=6 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=idl   class r=0 rows=120 best=20
+  class r=1 rows=120 best=21
+k=6 K0=6 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=p71   class r=0 rows=119 best=22
+  class r=1 rows=120 best=23
+k=6 K0=7 S=2 L=256 J=0 best=45/256 tail=excluded
+S=2 kind=p106   class r=0 rows=119 best=22
+  class r=1 rows=120 best=23
+k=6 K0=7 S=2 L=256 J=0 best=45/256 tail=excluded
+S=2 kind=np106   class r=0 rows=119 best=22
+  class r=1 rows=120 best=23
+k=6 K0=7 S=2 L=256 J=0 best=45/256 tail=excluded
+S=2 kind=idl   class r=0 rows=119 best=22
+  class r=1 rows=120 best=23
+k=6 K0=7 S=2 L=256 J=0 best=45/256 tail=excluded
+S=2 kind=p71   class r=0 rows=119 best=21
+  class r=1 rows=119 best=18
+k=6 K0=8 S=2 L=256 J=0 best=39/256 tail=excluded
+S=2 kind=p106   class r=0 rows=119 best=21
+  class r=1 rows=119 best=18
+k=6 K0=8 S=2 L=256 J=0 best=39/256 tail=excluded
+S=2 kind=np106   class r=0 rows=119 best=21
+  class r=1 rows=119 best=18
+k=6 K0=8 S=2 L=256 J=0 best=39/256 tail=excluded
+S=2 kind=idl   class r=0 rows=119 best=21
+  class r=1 rows=119 best=18
+k=6 K0=8 S=2 L=256 J=0 best=39/256 tail=excluded
+S=2 kind=p71   class r=0 rows=118 best=19
+  class r=1 rows=119 best=20
+k=6 K0=9 S=2 L=256 J=0 best=39/256 tail=excluded
+S=2 kind=p106   class r=0 rows=118 best=19
+  class r=1 rows=119 best=20
+k=6 K0=9 S=2 L=256 J=0 best=39/256 tail=excluded
+S=2 kind=np106   class r=0 rows=118 best=20
+  class r=1 rows=119 best=20
+k=6 K0=9 S=2 L=256 J=0 best=40/256 tail=excluded
+S=2 kind=idl   class r=0 rows=118 best=20
+  class r=1 rows=119 best=20
+k=6 K0=9 S=2 L=256 J=0 best=40/256 tail=excluded
+S=2 kind=p71   class r=0 rows=118 best=19
+  class r=1 rows=118 best=20
+k=6 K0=10 S=2 L=256 J=0 best=39/256 tail=excluded
+S=2 kind=p106   class r=0 rows=118 best=19
+  class r=1 rows=118 best=20
+k=6 K0=10 S=2 L=256 J=0 best=39/256 tail=excluded
+S=2 kind=np106   class r=0 rows=118 best=20
+  class r=1 rows=118 best=20
+k=6 K0=10 S=2 L=256 J=0 best=40/256 tail=excluded
+S=2 kind=idl   class r=0 rows=118 best=20
+  class r=1 rows=118 best=20
+k=6 K0=10 S=2 L=256 J=0 best=40/256 tail=excluded
+S=2 kind=p71   class r=0 rows=117 best=17
+  class r=1 rows=118 best=18
+k=6 K0=11 S=2 L=256 J=0 best=35/256 tail=excluded
+S=2 kind=p106   class r=0 rows=117 best=17
+  class r=1 rows=118 best=18
+k=6 K0=11 S=2 L=256 J=0 best=35/256 tail=excluded
+S=2 kind=np106   class r=0 rows=117 best=17
+  class r=1 rows=118 best=18
+k=6 K0=11 S=2 L=256 J=0 best=35/256 tail=excluded
+S=2 kind=idl   class r=0 rows=117 best=17
+  class r=1 rows=118 best=18
+k=6 K0=11 S=2 L=256 J=0 best=35/256 tail=excluded
+S=2 kind=p71   class r=0 rows=117 best=20
+  class r=1 rows=117 best=17
+k=6 K0=12 S=2 L=256 J=0 best=37/256 tail=excluded
+S=2 kind=p106   class r=0 rows=117 best=20
+  class r=1 rows=117 best=17
+k=6 K0=12 S=2 L=256 J=0 best=37/256 tail=excluded
+S=2 kind=np106   class r=0 rows=117 best=20
+  class r=1 rows=117 best=17
+k=6 K0=12 S=2 L=256 J=0 best=37/256 tail=excluded
+S=2 kind=idl   class r=0 rows=117 best=20
+  class r=1 rows=117 best=17
+k=6 K0=12 S=2 L=256 J=0 best=37/256 tail=excluded
+S=2 kind=p71   class r=0 rows=116 best=19
+  class r=1 rows=117 best=21
+k=6 K0=13 S=2 L=256 J=0 best=40/256 tail=excluded
+S=2 kind=p106   class r=0 rows=116 best=19
+  class r=1 rows=117 best=21
+k=6 K0=13 S=2 L=256 J=0 best=40/256 tail=excluded
+S=2 kind=np106   class r=0 rows=116 best=20
+  class r=1 rows=117 best=21
+k=6 K0=13 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=idl   class r=0 rows=116 best=20
+  class r=1 rows=117 best=21
+k=6 K0=13 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=p71   class r=0 rows=116 best=18
+  class r=1 rows=116 best=19
+k=6 K0=14 S=2 L=256 J=0 best=37/256 tail=excluded
+S=2 kind=p106   class r=0 rows=116 best=19
+  class r=1 rows=116 best=19
+k=6 K0=14 S=2 L=256 J=0 best=38/256 tail=excluded
+S=2 kind=np106   class r=0 rows=116 best=19
+  class r=1 rows=116 best=19
+k=6 K0=14 S=2 L=256 J=0 best=38/256 tail=excluded
+S=2 kind=idl   class r=0 rows=116 best=19
+  class r=1 rows=116 best=19
+k=6 K0=14 S=2 L=256 J=0 best=38/256 tail=excluded
+S=2 kind=p71   class r=0 rows=115 best=15
+  class r=1 rows=116 best=19
+k=6 K0=15 S=2 L=256 J=0 best=34/256 tail=excluded
+S=2 kind=p106   class r=0 rows=115 best=16
+  class r=1 rows=116 best=19
+k=6 K0=15 S=2 L=256 J=0 best=35/256 tail=excluded
+S=2 kind=np106   class r=0 rows=115 best=16
+  class r=1 rows=116 best=19
+k=6 K0=15 S=2 L=256 J=0 best=35/256 tail=excluded
+S=2 kind=idl   class r=0 rows=115 best=16
+  class r=1 rows=116 best=19
+k=6 K0=15 S=2 L=256 J=0 best=35/256 tail=excluded
+S=2 kind=p71   class r=0 rows=115 best=21
+  class r=1 rows=115 best=20
+k=6 K0=16 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=p106   class r=0 rows=115 best=21
+  class r=1 rows=115 best=20
+k=6 K0=16 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=np106   class r=0 rows=115 best=21
+  class r=1 rows=115 best=20
+k=6 K0=16 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=idl   class r=0 rows=115 best=21
+  class r=1 rows=115 best=20
+k=6 K0=16 S=2 L=256 J=0 best=41/256 tail=excluded
+S=2 kind=p71   class r=0 rows=114 best=17
+  class r=1 rows=115 best=19
+k=6 K0=17 S=2 L=256 J=0 best=36/256 tail=excluded
+S=2 kind=p106   class r=0 rows=114 best=17
+  class r=1 rows=115 best=19
+k=6 K0=17 S=2 L=256 J=0 best=36/256 tail=excluded
+S=2 kind=np106   class r=0 rows=114 best=17
+  class r=1 rows=115 best=19
+k=6 K0=17 S=2 L=256 J=0 best=36/256 tail=excluded
+S=2 kind=idl   class r=0 rows=114 best=17
+  class r=1 rows=115 best=19
+k=6 K0=17 S=2 L=256 J=0 best=36/256 tail=excluded
+S=2 kind=p71   class r=0 rows=114 best=17
+  class r=1 rows=114 best=17
+k=6 K0=18 S=2 L=256 J=0 best=34/256 tail=excluded
+S=2 kind=p106   class r=0 rows=114 best=17
+  class r=1 rows=114 best=17
+k=6 K0=18 S=2 L=256 J=0 best=34/256 tail=excluded
+S=2 kind=np106   class r=0 rows=114 best=17
+  class r=1 rows=114 best=17
+k=6 K0=18 S=2 L=256 J=0 best=34/256 tail=excluded
+S=2 kind=idl   class r=0 rows=114 best=17
+  class r=1 rows=114 best=17
+k=6 K0=18 S=2 L=256 J=0 best=34/256 tail=excluded
+S=2 kind=p71   class r=0 rows=113 best=17
+  class r=1 rows=114 best=20
+k=6 K0=19 S=2 L=256 J=0 best=37/256 tail=excluded
+S=2 kind=p106   class r=0 rows=113 best=17
+  class r=1 rows=114 best=20
+k=6 K0=19 S=2 L=256 J=0 best=37/256 tail=excluded
+S=2 kind=np106   class r=0 rows=113 best=17
+  class r=1 rows=114 best=20
+k=6 K0=19 S=2 L=256 J=0 best=37/256 tail=excluded
+S=2 kind=idl   class r=0 rows=113 best=17
+  class r=1 rows=114 best=20
+k=6 K0=19 S=2 L=256 J=0 best=37/256 tail=excluded
+S=2 kind=p71   class r=0 rows=123 best=30
+  class r=1 rows=124 best=31
+k=5 K0=1 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=p106   class r=0 rows=123 best=30
+  class r=1 rows=124 best=30
+k=5 K0=1 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=np106   class r=0 rows=123 best=31
+  class r=1 rows=124 best=32
+k=5 K0=1 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=idl   class r=0 rows=123 best=31
+  class r=1 rows=124 best=32
+k=5 K0=1 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=p71   class r=0 rows=123 best=31
+  class r=1 rows=123 best=29
+k=5 K0=2 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=p106   class r=0 rows=123 best=31
+  class r=1 rows=123 best=30
+k=5 K0=2 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=np106   class r=0 rows=123 best=32
+  class r=1 rows=123 best=31
+k=5 K0=2 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=idl   class r=0 rows=123 best=32
+  class r=1 rows=123 best=31
+k=5 K0=2 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=p71   class r=0 rows=122 best=33
+  class r=1 rows=123 best=33
+k=5 K0=3 S=2 L=256 J=0 best=66/256 tail=excluded
+S=2 kind=p106   class r=0 rows=122 best=33
+  class r=1 rows=123 best=35
+k=5 K0=3 S=2 L=256 J=0 best=68/256 tail=excluded
+S=2 kind=np106   class r=0 rows=122 best=33
+  class r=1 rows=123 best=36
+k=5 K0=3 S=2 L=256 J=0 best=69/256 tail=excluded
+S=2 kind=idl   class r=0 rows=122 best=33
+  class r=1 rows=123 best=36
+k=5 K0=3 S=2 L=256 J=0 best=69/256 tail=excluded
+S=2 kind=p71   class r=0 rows=122 best=27
+  class r=1 rows=122 best=28
+k=5 K0=4 S=2 L=256 J=0 best=55/256 tail=excluded
+S=2 kind=p106   class r=0 rows=122 best=29
+  class r=1 rows=122 best=27
+k=5 K0=4 S=2 L=256 J=0 best=56/256 tail=excluded
+S=2 kind=np106   class r=0 rows=122 best=30
+  class r=1 rows=122 best=29
+k=5 K0=4 S=2 L=256 J=0 best=59/256 tail=excluded
+S=2 kind=idl   class r=0 rows=122 best=30
+  class r=1 rows=122 best=29
+k=5 K0=4 S=2 L=256 J=0 best=59/256 tail=excluded
+S=2 kind=p71   class r=0 rows=121 best=29
+  class r=1 rows=122 best=31
+k=5 K0=5 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=p106   class r=0 rows=121 best=31
+  class r=1 rows=122 best=32
+k=5 K0=5 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=np106   class r=0 rows=121 best=31
+  class r=1 rows=122 best=32
+k=5 K0=5 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=idl   class r=0 rows=121 best=31
+  class r=1 rows=122 best=32
+k=5 K0=5 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=p71   class r=0 rows=121 best=30
+  class r=1 rows=121 best=27
+k=5 K0=6 S=2 L=256 J=0 best=57/256 tail=excluded
+S=2 kind=p106   class r=0 rows=121 best=32
+  class r=1 rows=121 best=29
+k=5 K0=6 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=np106   class r=0 rows=121 best=32
+  class r=1 rows=121 best=30
+k=5 K0=6 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=idl   class r=0 rows=121 best=32
+  class r=1 rows=121 best=30
+k=5 K0=6 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=p71   class r=0 rows=120 best=29
+  class r=1 rows=121 best=28
+k=5 K0=7 S=2 L=256 J=0 best=57/256 tail=excluded
+S=2 kind=p106   class r=0 rows=120 best=30
+  class r=1 rows=121 best=30
+k=5 K0=7 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=np106   class r=0 rows=120 best=31
+  class r=1 rows=121 best=30
+k=5 K0=7 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=idl   class r=0 rows=120 best=31
+  class r=1 rows=121 best=30
+k=5 K0=7 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=p71   class r=0 rows=120 best=31
+  class r=1 rows=120 best=30
+k=5 K0=8 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=p106   class r=0 rows=120 best=32
+  class r=1 rows=120 best=32
+k=5 K0=8 S=2 L=256 J=0 best=64/256 tail=excluded
+S=2 kind=np106   class r=0 rows=120 best=32
+  class r=1 rows=120 best=32
+k=5 K0=8 S=2 L=256 J=0 best=64/256 tail=excluded
+S=2 kind=idl   class r=0 rows=120 best=32
+  class r=1 rows=120 best=32
+k=5 K0=8 S=2 L=256 J=0 best=64/256 tail=excluded
+S=2 kind=p71   class r=0 rows=119 best=26
+  class r=1 rows=120 best=26
+k=5 K0=9 S=2 L=256 J=0 best=52/256 tail=excluded
+S=2 kind=p106   class r=0 rows=119 best=29
+  class r=1 rows=120 best=29
+k=5 K0=9 S=2 L=256 J=0 best=58/256 tail=excluded
+S=2 kind=np106   class r=0 rows=119 best=29
+  class r=1 rows=120 best=29
+k=5 K0=9 S=2 L=256 J=0 best=58/256 tail=excluded
+S=2 kind=idl   class r=0 rows=119 best=29
+  class r=1 rows=120 best=29
+k=5 K0=9 S=2 L=256 J=0 best=58/256 tail=excluded
+S=2 kind=p71   class r=0 rows=119 best=28
+  class r=1 rows=119 best=28
+k=5 K0=10 S=2 L=256 J=0 best=56/256 tail=excluded
+S=2 kind=p106   class r=0 rows=119 best=30
+  class r=1 rows=119 best=31
+k=5 K0=10 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=np106   class r=0 rows=119 best=31
+  class r=1 rows=119 best=31
+k=5 K0=10 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=idl   class r=0 rows=119 best=31
+  class r=1 rows=119 best=31
+k=5 K0=10 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=p71   class r=0 rows=118 best=26
+  class r=1 rows=119 best=27
+k=5 K0=11 S=2 L=256 J=0 best=53/256 tail=excluded
+S=2 kind=p106   class r=0 rows=118 best=30
+  class r=1 rows=119 best=30
+k=5 K0=11 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=np106   class r=0 rows=118 best=30
+  class r=1 rows=119 best=30
+k=5 K0=11 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=idl   class r=0 rows=118 best=30
+  class r=1 rows=119 best=30
+k=5 K0=11 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=p71   class r=0 rows=118 best=29
+  class r=1 rows=118 best=27
+k=5 K0=12 S=2 L=256 J=0 best=56/256 tail=excluded
+S=2 kind=p106   class r=0 rows=118 best=32
+  class r=1 rows=118 best=31
+k=5 K0=12 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=np106   class r=0 rows=118 best=32
+  class r=1 rows=118 best=31
+k=5 K0=12 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=idl   class r=0 rows=118 best=32
+  class r=1 rows=118 best=31
+k=5 K0=12 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=p71   class r=0 rows=117 best=26
+  class r=1 rows=118 best=27
+k=5 K0=13 S=2 L=256 J=0 best=53/256 tail=excluded
+S=2 kind=p106   class r=0 rows=117 best=28
+  class r=1 rows=118 best=30
+k=5 K0=13 S=2 L=256 J=0 best=58/256 tail=excluded
+S=2 kind=np106   class r=0 rows=117 best=28
+  class r=1 rows=118 best=30
+k=5 K0=13 S=2 L=256 J=0 best=58/256 tail=excluded
+S=2 kind=idl   class r=0 rows=117 best=28
+  class r=1 rows=118 best=30
+k=5 K0=13 S=2 L=256 J=0 best=58/256 tail=excluded
+S=2 kind=p71   class r=0 rows=117 best=27
+  class r=1 rows=117 best=29
+k=5 K0=14 S=2 L=256 J=0 best=56/256 tail=excluded
+S=2 kind=p106   class r=0 rows=117 best=30
+  class r=1 rows=117 best=32
+k=5 K0=14 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=np106   class r=0 rows=117 best=30
+  class r=1 rows=117 best=32
+k=5 K0=14 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=idl   class r=0 rows=117 best=30
+  class r=1 rows=117 best=32
+k=5 K0=14 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=p71   class r=0 rows=116 best=26
+  class r=1 rows=117 best=27
+k=5 K0=15 S=2 L=256 J=0 best=53/256 tail=excluded
+S=2 kind=p106   class r=0 rows=116 best=30
+  class r=1 rows=117 best=30
+k=5 K0=15 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=np106   class r=0 rows=116 best=30
+  class r=1 rows=117 best=30
+k=5 K0=15 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=idl   class r=0 rows=116 best=30
+  class r=1 rows=117 best=30
+k=5 K0=15 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=p71   class r=0 rows=116 best=26
+  class r=1 rows=116 best=27
+k=5 K0=16 S=2 L=256 J=0 best=53/256 tail=excluded
+S=2 kind=p106   class r=0 rows=116 best=29
+  class r=1 rows=116 best=29
+k=5 K0=16 S=2 L=256 J=0 best=58/256 tail=excluded
+S=2 kind=np106   class r=0 rows=116 best=30
+  class r=1 rows=116 best=29
+k=5 K0=16 S=2 L=256 J=0 best=59/256 tail=excluded
+S=2 kind=idl   class r=0 rows=116 best=30
+  class r=1 rows=116 best=29
+k=5 K0=16 S=2 L=256 J=0 best=59/256 tail=excluded
+S=2 kind=p71   class r=0 rows=115 best=28
+  class r=1 rows=116 best=30
+k=5 K0=17 S=2 L=256 J=0 best=58/256 tail=excluded
+S=2 kind=p106   class r=0 rows=115 best=30
+  class r=1 rows=116 best=32
+k=5 K0=17 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=np106   class r=0 rows=115 best=30
+  class r=1 rows=116 best=32
+k=5 K0=17 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=idl   class r=0 rows=115 best=30
+  class r=1 rows=116 best=32
+k=5 K0=17 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=p71   class r=0 rows=115 best=27
+  class r=1 rows=115 best=28
+k=5 K0=18 S=2 L=256 J=0 best=55/256 tail=excluded
+S=2 kind=p106   class r=0 rows=115 best=29
+  class r=1 rows=115 best=30
+k=5 K0=18 S=2 L=256 J=0 best=59/256 tail=excluded
+S=2 kind=np106   class r=0 rows=115 best=31
+  class r=1 rows=115 best=30
+k=5 K0=18 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=idl   class r=0 rows=115 best=31
+  class r=1 rows=115 best=30
+k=5 K0=18 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=p71   class r=0 rows=114 best=28
+  class r=1 rows=115 best=29
+k=5 K0=19 S=2 L=256 J=0 best=57/256 tail=excluded
+S=2 kind=p106   class r=0 rows=114 best=29
+  class r=1 rows=115 best=32
+k=5 K0=19 S=2 L=256 J=0 best=61/256 tail=excluded
+S=2 kind=np106   class r=0 rows=114 best=30
+  class r=1 rows=115 best=32
+k=5 K0=19 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=idl   class r=0 rows=114 best=30
+  class r=1 rows=115 best=32
+k=5 K0=19 S=2 L=256 J=0 best=62/256 tail=excluded
+S=2 kind=p71   class r=0 rows=114 best=29
+  class r=1 rows=114 best=27
+k=5 K0=20 S=2 L=256 J=0 best=56/256 tail=excluded
+S=2 kind=p106   class r=0 rows=114 best=30
+  class r=1 rows=114 best=29
+k=5 K0=20 S=2 L=256 J=0 best=59/256 tail=excluded
+S=2 kind=np106   class r=0 rows=114 best=31
+  class r=1 rows=114 best=29
+k=5 K0=20 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=idl   class r=0 rows=114 best=31
+  class r=1 rows=114 best=29
+k=5 K0=20 S=2 L=256 J=0 best=60/256 tail=excluded
+S=2 kind=p71   class r=0 rows=113 best=28
+  class r=1 rows=114 best=31
+k=5 K0=21 S=2 L=256 J=0 best=59/256 tail=excluded
+S=2 kind=p106   class r=0 rows=113 best=29
+  class r=1 rows=114 best=34
+k=5 K0=21 S=2 L=256 J=0 best=63/256 tail=excluded
+S=2 kind=np106   class r=0 rows=113 best=30
+  class r=1 rows=114 best=34
+k=5 K0=21 S=2 L=256 J=0 best=64/256 tail=excluded
+S=2 kind=idl   class r=0 rows=113 best=30
+  class r=1 rows=114 best=34
+k=5 K0=21 S=2 L=256 J=0 best=64/256 tail=excluded
+S=3 kind=p71   class r=0 rows=79 best=15
+  class r=1 rows=79 best=20
+  class r=2 rows=79 best=16
+k=7 K0=1 S=3 L=256 J=0 best=51/256 tail=excluded
+S=3 kind=p106   class r=0 rows=79 best=17
+  class r=1 rows=79 best=20
+  class r=2 rows=79 best=19
+k=7 K0=1 S=3 L=256 J=0 best=56/256 tail=excluded
+S=3 kind=np106   class r=0 rows=79 best=17
+  class r=1 rows=79 best=21
+  class r=2 rows=79 best=19
+k=7 K0=1 S=3 L=256 J=0 best=57/256 tail=excluded
+S=3 kind=idl   class r=0 rows=79 best=17
+  class r=1 rows=79 best=21
+  class r=2 rows=79 best=19
+k=7 K0=1 S=3 L=256 J=0 best=57/256 tail=excluded
+S=3 kind=p71   class r=0 rows=79 best=16
+  class r=1 rows=78 best=21
+  class r=2 rows=79 best=17
+k=7 K0=2 S=3 L=256 J=0 best=54/256 tail=excluded
+S=3 kind=p106   class r=0 rows=79 best=19
+  class r=1 rows=78 best=21
+  class r=2 rows=79 best=19
+k=7 K0=2 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=np106   class r=0 rows=79 best=19
+  class r=1 rows=78 best=21
+  class r=2 rows=79 best=19
+k=7 K0=2 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=idl   class r=0 rows=79 best=19
+  class r=1 rows=78 best=21
+  class r=2 rows=79 best=19
+k=7 K0=2 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=p71   class r=0 rows=79 best=15
+  class r=1 rows=78 best=17
+  class r=2 rows=78 best=16
+k=7 K0=3 S=3 L=256 J=0 best=48/256 tail=excluded
+S=3 kind=p106   class r=0 rows=79 best=20
+  class r=1 rows=78 best=17
+  class r=2 rows=78 best=19
+k=7 K0=3 S=3 L=256 J=0 best=56/256 tail=excluded
+S=3 kind=np106   class r=0 rows=79 best=20
+  class r=1 rows=78 best=17
+  class r=2 rows=78 best=19
+k=7 K0=3 S=3 L=256 J=0 best=56/256 tail=excluded
+S=3 kind=idl   class r=0 rows=79 best=20
+  class r=1 rows=78 best=17
+  class r=2 rows=78 best=19
+k=7 K0=3 S=3 L=256 J=0 best=56/256 tail=excluded
+S=3 kind=p71   class r=0 rows=78 best=17
+  class r=1 rows=78 best=19
+  class r=2 rows=78 best=17
+k=7 K0=4 S=3 L=256 J=0 best=53/256 tail=excluded
+S=3 kind=p106   class r=0 rows=78 best=19
+  class r=1 rows=78 best=19
+  class r=2 rows=78 best=21
+k=7 K0=4 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=np106   class r=0 rows=78 best=20
+  class r=1 rows=78 best=19
+  class r=2 rows=78 best=21
+k=7 K0=4 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=idl   class r=0 rows=78 best=20
+  class r=1 rows=78 best=19
+  class r=2 rows=78 best=21
+k=7 K0=4 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=p71   class r=0 rows=78 best=18
+  class r=1 rows=77 best=19
+  class r=2 rows=78 best=17
+k=7 K0=5 S=3 L=256 J=0 best=54/256 tail=excluded
+S=3 kind=p106   class r=0 rows=78 best=20
+  class r=1 rows=77 best=20
+  class r=2 rows=78 best=19
+k=7 K0=5 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=np106   class r=0 rows=78 best=21
+  class r=1 rows=77 best=20
+  class r=2 rows=78 best=19
+k=7 K0=5 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=idl   class r=0 rows=78 best=21
+  class r=1 rows=77 best=20
+  class r=2 rows=78 best=19
+k=7 K0=5 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=p71   class r=0 rows=78 best=16
+  class r=1 rows=77 best=20
+  class r=2 rows=77 best=16
+k=7 K0=6 S=3 L=256 J=0 best=52/256 tail=excluded
+S=3 kind=p106   class r=0 rows=78 best=18
+  class r=1 rows=77 best=21
+  class r=2 rows=77 best=19
+k=7 K0=6 S=3 L=256 J=0 best=58/256 tail=excluded
+S=3 kind=np106   class r=0 rows=78 best=18
+  class r=1 rows=77 best=21
+  class r=2 rows=77 best=20
+k=7 K0=6 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=idl   class r=0 rows=78 best=18
+  class r=1 rows=77 best=21
+  class r=2 rows=77 best=20
+k=7 K0=6 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=p71   class r=0 rows=77 best=15
+  class r=1 rows=77 best=20
+  class r=2 rows=77 best=17
+k=7 K0=7 S=3 L=256 J=0 best=52/256 tail=excluded
+S=3 kind=p106   class r=0 rows=77 best=19
+  class r=1 rows=77 best=20
+  class r=2 rows=77 best=19
+k=7 K0=7 S=3 L=256 J=0 best=58/256 tail=excluded
+S=3 kind=np106   class r=0 rows=77 best=19
+  class r=1 rows=77 best=20
+  class r=2 rows=77 best=20
+k=7 K0=7 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=idl   class r=0 rows=77 best=19
+  class r=1 rows=77 best=20
+  class r=2 rows=77 best=20
+k=7 K0=7 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=p71   class r=0 rows=77 best=13
+  class r=1 rows=76 best=18
+  class r=2 rows=77 best=14
+k=7 K0=8 S=3 L=256 J=0 best=45/256 tail=excluded
+S=3 kind=p106   class r=0 rows=77 best=17
+  class r=1 rows=76 best=19
+  class r=2 rows=77 best=18
+k=7 K0=8 S=3 L=256 J=0 best=54/256 tail=excluded
+S=3 kind=np106   class r=0 rows=77 best=18
+  class r=1 rows=76 best=19
+  class r=2 rows=77 best=19
+k=7 K0=8 S=3 L=256 J=0 best=56/256 tail=excluded
+S=3 kind=idl   class r=0 rows=77 best=18
+  class r=1 rows=76 best=19
+  class r=2 rows=77 best=19
+k=7 K0=8 S=3 L=256 J=0 best=56/256 tail=excluded
+S=3 kind=p71   class r=0 rows=77 best=17
+  class r=1 rows=76 best=18
+  class r=2 rows=76 best=17
+k=7 K0=9 S=3 L=256 J=0 best=52/256 tail=excluded
+S=3 kind=p106   class r=0 rows=77 best=20
+  class r=1 rows=76 best=18
+  class r=2 rows=76 best=21
+k=7 K0=9 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=np106   class r=0 rows=77 best=20
+  class r=1 rows=76 best=18
+  class r=2 rows=76 best=22
+k=7 K0=9 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=idl   class r=0 rows=77 best=20
+  class r=1 rows=76 best=18
+  class r=2 rows=76 best=22
+k=7 K0=9 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=p71   class r=0 rows=76 best=16
+  class r=1 rows=76 best=20
+  class r=2 rows=76 best=14
+k=7 K0=10 S=3 L=256 J=0 best=50/256 tail=excluded
+S=3 kind=p106   class r=0 rows=76 best=20
+  class r=1 rows=76 best=21
+  class r=2 rows=76 best=18
+k=7 K0=10 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=np106   class r=0 rows=76 best=20
+  class r=1 rows=76 best=21
+  class r=2 rows=76 best=18
+k=7 K0=10 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=idl   class r=0 rows=76 best=20
+  class r=1 rows=76 best=21
+  class r=2 rows=76 best=18
+k=7 K0=10 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=p71   class r=0 rows=76 best=18
+  class r=1 rows=75 best=21
+  class r=2 rows=76 best=15
+k=7 K0=11 S=3 L=256 J=0 best=54/256 tail=excluded
+S=3 kind=p106   class r=0 rows=76 best=23
+  class r=1 rows=75 best=21
+  class r=2 rows=76 best=18
+k=7 K0=11 S=3 L=256 J=0 best=62/256 tail=excluded
+S=3 kind=np106   class r=0 rows=76 best=23
+  class r=1 rows=75 best=21
+  class r=2 rows=76 best=19
+k=7 K0=11 S=3 L=256 J=0 best=63/256 tail=excluded
+S=3 kind=idl   class r=0 rows=76 best=23
+  class r=1 rows=75 best=21
+  class r=2 rows=76 best=19
+k=7 K0=11 S=3 L=256 J=0 best=63/256 tail=excluded
+S=3 kind=p71   class r=0 rows=80 best=12
+  class r=1 rows=80 best=13
+  class r=2 rows=80 best=13
+k=6 K0=1 S=3 L=256 J=0 best=38/256 tail=excluded
+S=3 kind=p106   class r=0 rows=80 best=12
+  class r=1 rows=80 best=13
+  class r=2 rows=80 best=13
+k=6 K0=1 S=3 L=256 J=0 best=38/256 tail=excluded
+S=3 kind=np106   class r=0 rows=80 best=12
+  class r=1 rows=80 best=14
+  class r=2 rows=80 best=13
+k=6 K0=1 S=3 L=256 J=0 best=39/256 tail=excluded
+S=3 kind=idl   class r=0 rows=80 best=12
+  class r=1 rows=80 best=14
+  class r=2 rows=80 best=13
+k=6 K0=1 S=3 L=256 J=0 best=39/256 tail=excluded
+S=3 kind=p71   class r=0 rows=80 best=13
+  class r=1 rows=79 best=14
+  class r=2 rows=80 best=14
+k=6 K0=2 S=3 L=256 J=0 best=41/256 tail=excluded
+S=3 kind=p106   class r=0 rows=80 best=13
+  class r=1 rows=79 best=14
+  class r=2 rows=80 best=14
+k=6 K0=2 S=3 L=256 J=0 best=41/256 tail=excluded
+S=3 kind=np106   class r=0 rows=80 best=13
+  class r=1 rows=79 best=14
+  class r=2 rows=80 best=14
+k=6 K0=2 S=3 L=256 J=0 best=41/256 tail=excluded
+S=3 kind=idl   class r=0 rows=80 best=13
+  class r=1 rows=79 best=14
+  class r=2 rows=80 best=14
+k=6 K0=2 S=3 L=256 J=0 best=41/256 tail=excluded
+S=3 kind=p71   class r=0 rows=80 best=14
+  class r=1 rows=79 best=15
+  class r=2 rows=79 best=14
+k=6 K0=3 S=3 L=256 J=0 best=43/256 tail=excluded
+S=3 kind=p106   class r=0 rows=80 best=14
+  class r=1 rows=79 best=15
+  class r=2 rows=79 best=14
+k=6 K0=3 S=3 L=256 J=0 best=43/256 tail=excluded
+S=3 kind=np106   class r=0 rows=80 best=14
+  class r=1 rows=79 best=16
+  class r=2 rows=79 best=14
+k=6 K0=3 S=3 L=256 J=0 best=44/256 tail=excluded
+S=3 kind=idl   class r=0 rows=80 best=14
+  class r=1 rows=79 best=16
+  class r=2 rows=79 best=14
+k=6 K0=3 S=3 L=256 J=0 best=44/256 tail=excluded
+S=3 kind=p71   class r=0 rows=79 best=13
+  class r=1 rows=79 best=16
+  class r=2 rows=79 best=10
+k=6 K0=4 S=3 L=256 J=0 best=39/256 tail=excluded
+S=3 kind=p106   class r=0 rows=79 best=13
+  class r=1 rows=79 best=16
+  class r=2 rows=79 best=10
+k=6 K0=4 S=3 L=256 J=0 best=39/256 tail=excluded
+S=3 kind=np106   class r=0 rows=79 best=13
+  class r=1 rows=79 best=16
+  class r=2 rows=79 best=10
+k=6 K0=4 S=3 L=256 J=0 best=39/256 tail=excluded
+S=3 kind=idl   class r=0 rows=79 best=13
+  class r=1 rows=79 best=16
+  class r=2 rows=79 best=10
+k=6 K0=4 S=3 L=256 J=0 best=39/256 tail=excluded
+S=3 kind=p71   class r=0 rows=79 best=12
+  class r=1 rows=78 best=15
+  class r=2 rows=79 best=16
+k=6 K0=5 S=3 L=256 J=0 best=43/256 tail=excluded
+S=3 kind=p106   class r=0 rows=79 best=12
+  class r=1 rows=78 best=15
+  class r=2 rows=79 best=16
+k=6 K0=5 S=3 L=256 J=0 best=43/256 tail=excluded
+S=3 kind=np106   class r=0 rows=79 best=12
+  class r=1 rows=78 best=15
+  class r=2 rows=79 best=16
+k=6 K0=5 S=3 L=256 J=0 best=43/256 tail=excluded
+S=3 kind=idl   class r=0 rows=79 best=12
+  class r=1 rows=78 best=15
+  class r=2 rows=79 best=16
+k=6 K0=5 S=3 L=256 J=0 best=43/256 tail=excluded
+S=3 kind=p71   class r=0 rows=79 best=13
+  class r=1 rows=78 best=12
+  class r=2 rows=78 best=12
+k=6 K0=6 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=p106   class r=0 rows=79 best=13
+  class r=1 rows=78 best=12
+  class r=2 rows=78 best=12
+k=6 K0=6 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=np106   class r=0 rows=79 best=13
+  class r=1 rows=78 best=13
+  class r=2 rows=78 best=12
+k=6 K0=6 S=3 L=256 J=0 best=38/256 tail=excluded
+S=3 kind=idl   class r=0 rows=79 best=13
+  class r=1 rows=78 best=13
+  class r=2 rows=78 best=12
+k=6 K0=6 S=3 L=256 J=0 best=38/256 tail=excluded
+S=3 kind=p71   class r=0 rows=78 best=14
+  class r=1 rows=78 best=11
+  class r=2 rows=78 best=11
+k=6 K0=7 S=3 L=256 J=0 best=36/256 tail=excluded
+S=3 kind=p106   class r=0 rows=78 best=14
+  class r=1 rows=78 best=11
+  class r=2 rows=78 best=11
+k=6 K0=7 S=3 L=256 J=0 best=36/256 tail=excluded
+S=3 kind=np106   class r=0 rows=78 best=14
+  class r=1 rows=78 best=11
+  class r=2 rows=78 best=11
+k=6 K0=7 S=3 L=256 J=0 best=36/256 tail=excluded
+S=3 kind=idl   class r=0 rows=78 best=14
+  class r=1 rows=78 best=11
+  class r=2 rows=78 best=11
+k=6 K0=7 S=3 L=256 J=0 best=36/256 tail=excluded
+S=3 kind=p71   class r=0 rows=78 best=12
+  class r=1 rows=77 best=13
+  class r=2 rows=78 best=13
+k=6 K0=8 S=3 L=256 J=0 best=38/256 tail=excluded
+S=3 kind=p106   class r=0 rows=78 best=12
+  class r=1 rows=77 best=13
+  class r=2 rows=78 best=13
+k=6 K0=8 S=3 L=256 J=0 best=38/256 tail=excluded
+S=3 kind=np106   class r=0 rows=78 best=12
+  class r=1 rows=77 best=13
+  class r=2 rows=78 best=13
+k=6 K0=8 S=3 L=256 J=0 best=38/256 tail=excluded
+S=3 kind=idl   class r=0 rows=78 best=12
+  class r=1 rows=77 best=13
+  class r=2 rows=78 best=13
+k=6 K0=8 S=3 L=256 J=0 best=38/256 tail=excluded
+S=3 kind=p71   class r=0 rows=78 best=14
+  class r=1 rows=77 best=14
+  class r=2 rows=77 best=13
+k=6 K0=9 S=3 L=256 J=0 best=41/256 tail=excluded
+S=3 kind=p106   class r=0 rows=78 best=14
+  class r=1 rows=77 best=14
+  class r=2 rows=77 best=13
+k=6 K0=9 S=3 L=256 J=0 best=41/256 tail=excluded
+S=3 kind=np106   class r=0 rows=78 best=14
+  class r=1 rows=77 best=14
+  class r=2 rows=77 best=13
+k=6 K0=9 S=3 L=256 J=0 best=41/256 tail=excluded
+S=3 kind=idl   class r=0 rows=78 best=14
+  class r=1 rows=77 best=14
+  class r=2 rows=77 best=13
+k=6 K0=9 S=3 L=256 J=0 best=41/256 tail=excluded
+S=3 kind=p71   class r=0 rows=77 best=13
+  class r=1 rows=77 best=13
+  class r=2 rows=77 best=10
+k=6 K0=10 S=3 L=256 J=0 best=36/256 tail=excluded
+S=3 kind=p106   class r=0 rows=77 best=13
+  class r=1 rows=77 best=13
+  class r=2 rows=77 best=11
+k=6 K0=10 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=np106   class r=0 rows=77 best=13
+  class r=1 rows=77 best=13
+  class r=2 rows=77 best=11
+k=6 K0=10 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=idl   class r=0 rows=77 best=13
+  class r=1 rows=77 best=13
+  class r=2 rows=77 best=11
+k=6 K0=10 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=p71   class r=0 rows=77 best=14
+  class r=1 rows=76 best=13
+  class r=2 rows=77 best=14
+k=6 K0=11 S=3 L=256 J=0 best=41/256 tail=excluded
+S=3 kind=p106   class r=0 rows=77 best=14
+  class r=1 rows=76 best=13
+  class r=2 rows=77 best=15
+k=6 K0=11 S=3 L=256 J=0 best=42/256 tail=excluded
+S=3 kind=np106   class r=0 rows=77 best=14
+  class r=1 rows=76 best=13
+  class r=2 rows=77 best=15
+k=6 K0=11 S=3 L=256 J=0 best=42/256 tail=excluded
+S=3 kind=idl   class r=0 rows=77 best=14
+  class r=1 rows=76 best=13
+  class r=2 rows=77 best=15
+k=6 K0=11 S=3 L=256 J=0 best=42/256 tail=excluded
+S=3 kind=p71   class r=0 rows=77 best=12
+  class r=1 rows=76 best=12
+  class r=2 rows=76 best=12
+k=6 K0=12 S=3 L=256 J=0 best=36/256 tail=excluded
+S=3 kind=p106   class r=0 rows=77 best=12
+  class r=1 rows=76 best=12
+  class r=2 rows=76 best=13
+k=6 K0=12 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=np106   class r=0 rows=77 best=12
+  class r=1 rows=76 best=12
+  class r=2 rows=76 best=13
+k=6 K0=12 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=idl   class r=0 rows=77 best=12
+  class r=1 rows=76 best=12
+  class r=2 rows=76 best=13
+k=6 K0=12 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=p71   class r=0 rows=76 best=14
+  class r=1 rows=76 best=13
+  class r=2 rows=76 best=10
+k=6 K0=13 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=p106   class r=0 rows=76 best=14
+  class r=1 rows=76 best=13
+  class r=2 rows=76 best=10
+k=6 K0=13 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=np106   class r=0 rows=76 best=14
+  class r=1 rows=76 best=13
+  class r=2 rows=76 best=10
+k=6 K0=13 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=idl   class r=0 rows=76 best=14
+  class r=1 rows=76 best=13
+  class r=2 rows=76 best=10
+k=6 K0=13 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=p71   class r=0 rows=76 best=12
+  class r=1 rows=75 best=12
+  class r=2 rows=76 best=11
+k=6 K0=14 S=3 L=256 J=0 best=35/256 tail=excluded
+S=3 kind=p106   class r=0 rows=76 best=12
+  class r=1 rows=75 best=12
+  class r=2 rows=76 best=12
+k=6 K0=14 S=3 L=256 J=0 best=36/256 tail=excluded
+S=3 kind=np106   class r=0 rows=76 best=12
+  class r=1 rows=75 best=13
+  class r=2 rows=76 best=12
+k=6 K0=14 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=idl   class r=0 rows=76 best=12
+  class r=1 rows=75 best=13
+  class r=2 rows=76 best=12
+k=6 K0=14 S=3 L=256 J=0 best=37/256 tail=excluded
+S=3 kind=p71   class r=0 rows=81 best=19
+  class r=1 rows=81 best=20
+  class r=2 rows=81 best=23
+k=5 K0=1 S=3 L=256 J=0 best=62/256 tail=excluded
+S=3 kind=p106   class r=0 rows=81 best=19
+  class r=1 rows=81 best=20
+  class r=2 rows=81 best=26
+k=5 K0=1 S=3 L=256 J=0 best=65/256 tail=excluded
+S=3 kind=np106   class r=0 rows=81 best=19
+  class r=1 rows=81 best=20
+  class r=2 rows=81 best=26
+k=5 K0=1 S=3 L=256 J=0 best=65/256 tail=excluded
+S=3 kind=idl   class r=0 rows=81 best=19
+  class r=1 rows=81 best=20
+  class r=2 rows=81 best=26
+k=5 K0=1 S=3 L=256 J=0 best=65/256 tail=excluded
+S=3 kind=p71   class r=0 rows=81 best=18
+  class r=1 rows=80 best=20
+  class r=2 rows=81 best=23
+k=5 K0=2 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=p106   class r=0 rows=81 best=20
+  class r=1 rows=80 best=20
+  class r=2 rows=81 best=24
+k=5 K0=2 S=3 L=256 J=0 best=64/256 tail=excluded
+S=3 kind=np106   class r=0 rows=81 best=22
+  class r=1 rows=80 best=20
+  class r=2 rows=81 best=24
+k=5 K0=2 S=3 L=256 J=0 best=66/256 tail=excluded
+S=3 kind=idl   class r=0 rows=81 best=22
+  class r=1 rows=80 best=20
+  class r=2 rows=81 best=24
+k=5 K0=2 S=3 L=256 J=0 best=66/256 tail=excluded
+S=3 kind=p71   class r=0 rows=81 best=21
+  class r=1 rows=80 best=20
+  class r=2 rows=80 best=18
+k=5 K0=3 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=p106   class r=0 rows=81 best=20
+  class r=1 rows=80 best=20
+  class r=2 rows=80 best=20
+k=5 K0=3 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=np106   class r=0 rows=81 best=21
+  class r=1 rows=80 best=20
+  class r=2 rows=80 best=20
+k=5 K0=3 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=idl   class r=0 rows=81 best=21
+  class r=1 rows=80 best=20
+  class r=2 rows=80 best=20
+k=5 K0=3 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=p71   class r=0 rows=80 best=18
+  class r=1 rows=80 best=20
+  class r=2 rows=80 best=21
+k=5 K0=4 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=p106   class r=0 rows=80 best=19
+  class r=1 rows=80 best=20
+  class r=2 rows=80 best=22
+k=5 K0=4 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=np106   class r=0 rows=80 best=19
+  class r=1 rows=80 best=21
+  class r=2 rows=80 best=22
+k=5 K0=4 S=3 L=256 J=0 best=62/256 tail=excluded
+S=3 kind=idl   class r=0 rows=80 best=19
+  class r=1 rows=80 best=21
+  class r=2 rows=80 best=22
+k=5 K0=4 S=3 L=256 J=0 best=62/256 tail=excluded
+S=3 kind=p71   class r=0 rows=80 best=20
+  class r=1 rows=79 best=19
+  class r=2 rows=80 best=20
+k=5 K0=5 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=p106   class r=0 rows=80 best=23
+  class r=1 rows=79 best=20
+  class r=2 rows=80 best=23
+k=5 K0=5 S=3 L=256 J=0 best=66/256 tail=excluded
+S=3 kind=np106   class r=0 rows=80 best=23
+  class r=1 rows=79 best=20
+  class r=2 rows=80 best=23
+k=5 K0=5 S=3 L=256 J=0 best=66/256 tail=excluded
+S=3 kind=idl   class r=0 rows=80 best=23
+  class r=1 rows=79 best=20
+  class r=2 rows=80 best=23
+k=5 K0=5 S=3 L=256 J=0 best=66/256 tail=excluded
+S=3 kind=p71   class r=0 rows=80 best=18
+  class r=1 rows=79 best=19
+  class r=2 rows=79 best=17
+k=5 K0=6 S=3 L=256 J=0 best=54/256 tail=excluded
+S=3 kind=p106   class r=0 rows=80 best=20
+  class r=1 rows=79 best=19
+  class r=2 rows=79 best=20
+k=5 K0=6 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=np106   class r=0 rows=80 best=21
+  class r=1 rows=79 best=19
+  class r=2 rows=79 best=20
+k=5 K0=6 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=idl   class r=0 rows=80 best=21
+  class r=1 rows=79 best=19
+  class r=2 rows=79 best=20
+k=5 K0=6 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=p71   class r=0 rows=79 best=18
+  class r=1 rows=79 best=21
+  class r=2 rows=79 best=18
+k=5 K0=7 S=3 L=256 J=0 best=57/256 tail=excluded
+S=3 kind=p106   class r=0 rows=79 best=19
+  class r=1 rows=79 best=21
+  class r=2 rows=79 best=20
+k=5 K0=7 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=np106   class r=0 rows=79 best=20
+  class r=1 rows=79 best=21
+  class r=2 rows=79 best=20
+k=5 K0=7 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=idl   class r=0 rows=79 best=20
+  class r=1 rows=79 best=21
+  class r=2 rows=79 best=20
+k=5 K0=7 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=p71   class r=0 rows=79 best=18
+  class r=1 rows=78 best=20
+  class r=2 rows=79 best=16
+k=5 K0=8 S=3 L=256 J=0 best=54/256 tail=excluded
+S=3 kind=p106   class r=0 rows=79 best=21
+  class r=1 rows=78 best=21
+  class r=2 rows=79 best=19
+k=5 K0=8 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=np106   class r=0 rows=79 best=21
+  class r=1 rows=78 best=21
+  class r=2 rows=79 best=19
+k=5 K0=8 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=idl   class r=0 rows=79 best=21
+  class r=1 rows=78 best=21
+  class r=2 rows=79 best=19
+k=5 K0=8 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=p71   class r=0 rows=79 best=16
+  class r=1 rows=78 best=18
+  class r=2 rows=78 best=16
+k=5 K0=9 S=3 L=256 J=0 best=50/256 tail=excluded
+S=3 kind=p106   class r=0 rows=79 best=20
+  class r=1 rows=78 best=18
+  class r=2 rows=78 best=20
+k=5 K0=9 S=3 L=256 J=0 best=58/256 tail=excluded
+S=3 kind=np106   class r=0 rows=79 best=21
+  class r=1 rows=78 best=18
+  class r=2 rows=78 best=20
+k=5 K0=9 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=idl   class r=0 rows=79 best=21
+  class r=1 rows=78 best=18
+  class r=2 rows=78 best=20
+k=5 K0=9 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=p71   class r=0 rows=78 best=19
+  class r=1 rows=78 best=20
+  class r=2 rows=78 best=17
+k=5 K0=10 S=3 L=256 J=0 best=56/256 tail=excluded
+S=3 kind=p106   class r=0 rows=78 best=21
+  class r=1 rows=78 best=20
+  class r=2 rows=78 best=21
+k=5 K0=10 S=3 L=256 J=0 best=62/256 tail=excluded
+S=3 kind=np106   class r=0 rows=78 best=21
+  class r=1 rows=78 best=20
+  class r=2 rows=78 best=21
+k=5 K0=10 S=3 L=256 J=0 best=62/256 tail=excluded
+S=3 kind=idl   class r=0 rows=78 best=21
+  class r=1 rows=78 best=20
+  class r=2 rows=78 best=21
+k=5 K0=10 S=3 L=256 J=0 best=62/256 tail=excluded
+S=3 kind=p71   class r=0 rows=78 best=18
+  class r=1 rows=77 best=19
+  class r=2 rows=78 best=18
+k=5 K0=11 S=3 L=256 J=0 best=55/256 tail=excluded
+S=3 kind=p106   class r=0 rows=78 best=21
+  class r=1 rows=77 best=19
+  class r=2 rows=78 best=20
+k=5 K0=11 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=np106   class r=0 rows=78 best=21
+  class r=1 rows=77 best=19
+  class r=2 rows=78 best=20
+k=5 K0=11 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=idl   class r=0 rows=78 best=21
+  class r=1 rows=77 best=19
+  class r=2 rows=78 best=20
+k=5 K0=11 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=p71   class r=0 rows=78 best=19
+  class r=1 rows=77 best=20
+  class r=2 rows=77 best=18
+k=5 K0=12 S=3 L=256 J=0 best=57/256 tail=excluded
+S=3 kind=p106   class r=0 rows=78 best=22
+  class r=1 rows=77 best=20
+  class r=2 rows=77 best=20
+k=5 K0=12 S=3 L=256 J=0 best=62/256 tail=excluded
+S=3 kind=np106   class r=0 rows=78 best=22
+  class r=1 rows=77 best=20
+  class r=2 rows=77 best=21
+k=5 K0=12 S=3 L=256 J=0 best=63/256 tail=excluded
+S=3 kind=idl   class r=0 rows=78 best=22
+  class r=1 rows=77 best=20
+  class r=2 rows=77 best=21
+k=5 K0=12 S=3 L=256 J=0 best=63/256 tail=excluded
+S=3 kind=p71   class r=0 rows=77 best=16
+  class r=1 rows=77 best=19
+  class r=2 rows=77 best=18
+k=5 K0=13 S=3 L=256 J=0 best=53/256 tail=excluded
+S=3 kind=p106   class r=0 rows=77 best=18
+  class r=1 rows=77 best=19
+  class r=2 rows=77 best=19
+k=5 K0=13 S=3 L=256 J=0 best=56/256 tail=excluded
+S=3 kind=np106   class r=0 rows=77 best=18
+  class r=1 rows=77 best=19
+  class r=2 rows=77 best=20
+k=5 K0=13 S=3 L=256 J=0 best=57/256 tail=excluded
+S=3 kind=idl   class r=0 rows=77 best=18
+  class r=1 rows=77 best=19
+  class r=2 rows=77 best=20
+k=5 K0=13 S=3 L=256 J=0 best=57/256 tail=excluded
+S=3 kind=p71   class r=0 rows=77 best=16
+  class r=1 rows=76 best=19
+  class r=2 rows=77 best=17
+k=5 K0=14 S=3 L=256 J=0 best=52/256 tail=excluded
+S=3 kind=p106   class r=0 rows=77 best=19
+  class r=1 rows=76 best=20
+  class r=2 rows=77 best=20
+k=5 K0=14 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=np106   class r=0 rows=77 best=19
+  class r=1 rows=76 best=20
+  class r=2 rows=77 best=20
+k=5 K0=14 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=idl   class r=0 rows=77 best=19
+  class r=1 rows=76 best=20
+  class r=2 rows=77 best=20
+k=5 K0=14 S=3 L=256 J=0 best=59/256 tail=excluded
+S=3 kind=p71   class r=0 rows=77 best=19
+  class r=1 rows=76 best=18
+  class r=2 rows=76 best=19
+k=5 K0=15 S=3 L=256 J=0 best=56/256 tail=excluded
+S=3 kind=p106   class r=0 rows=77 best=21
+  class r=1 rows=76 best=19
+  class r=2 rows=76 best=21
+k=5 K0=15 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=np106   class r=0 rows=77 best=21
+  class r=1 rows=76 best=19
+  class r=2 rows=76 best=21
+k=5 K0=15 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=idl   class r=0 rows=77 best=21
+  class r=1 rows=76 best=19
+  class r=2 rows=76 best=21
+k=5 K0=15 S=3 L=256 J=0 best=61/256 tail=excluded
+S=3 kind=p71   class r=0 rows=76 best=17
+  class r=1 rows=76 best=19
+  class r=2 rows=76 best=18
+k=5 K0=16 S=3 L=256 J=0 best=54/256 tail=excluded
+S=3 kind=p106   class r=0 rows=76 best=20
+  class r=1 rows=76 best=19
+  class r=2 rows=76 best=21
+k=5 K0=16 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=np106   class r=0 rows=76 best=20
+  class r=1 rows=76 best=19
+  class r=2 rows=76 best=21
+k=5 K0=16 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=idl   class r=0 rows=76 best=20
+  class r=1 rows=76 best=19
+  class r=2 rows=76 best=21
+k=5 K0=16 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=p71   class r=0 rows=76 best=20
+  class r=1 rows=75 best=20
+  class r=2 rows=76 best=20
+k=5 K0=17 S=3 L=256 J=0 best=60/256 tail=excluded
+S=3 kind=p106   class r=0 rows=76 best=23
+  class r=1 rows=75 best=20
+  class r=2 rows=76 best=20
+k=5 K0=17 S=3 L=256 J=0 best=63/256 tail=excluded
+S=3 kind=np106   class r=0 rows=76 best=23
+  class r=1 rows=75 best=21
+  class r=2 rows=76 best=22
+k=5 K0=17 S=3 L=256 J=0 best=66/256 tail=excluded
+S=3 kind=idl   class r=0 rows=76 best=23
+  class r=1 rows=75 best=21
+  class r=2 rows=76 best=22
+k=5 K0=17 S=3 L=256 J=0 best=66/256 tail=excluded
