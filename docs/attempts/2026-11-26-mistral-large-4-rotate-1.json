@@ -1,0 +1,48 @@
+{
+  "artifacts": [
+    "research/rotate-1-mistral-large-4/emit2.py",
+    "research/rotate-1-mistral-large-4/dpk3.c",
+    "research/rotate-1-mistral-large-4/dpk2.c",
+    "research/rotate-1-mistral-large-4/inputs_256.json",
+    "research/rotate-1-mistral-large-4/verify_native.json",
+    "research/rotate-1-mistral-large-4/verify_summary.json"
+  ],
+  "best_candidate": {
+    "claimed_correct_cases": 62,
+    "claimed_total_cases": 256,
+    "program": "docs/attempts/2026-11-26-mistral-large-4-rotate-1.best.mal"
+  },
+  "budget": {
+    "next": "two-level table dispatch is blocked by the MOVD reach bound (pointers must stay < 256, and crazy(b,K) >= 729 for every K); loop families with CRZ-in-body remain unpriced; JMP-based code reuse for rot cycles",
+    "spent": "contract extraction + native scorer harness (Rust, same classic_malbolge crate); exact stride-S walk DP (dpk3) swept over S in {1,2,3,4}, k in {5,7,9}, K0 in 1..20; premix rotr^J real-layout builds (J in {0,2,7}); post-chain search over the DP-optimal walk (crz-const/rot/finb/swp genomes, 2x500s hill-climb); straight-line two-register free-space anneal (sline, depth 10)"
+  },
+  "builds_on": [
+    "docs/attempts/2026-08-10-claude-rotate-1.json",
+    "docs/attempts/2026-09-05-fable5-rotate-1.json"
+  ],
+  "date": "2026-11-26",
+  "file": "docs/attempts/2026-11-26-mistral-large-4-rotate-1.json",
+  "manifest": {
+    "harness": "opencode (OpenCode session on Danny's machine, model mistralai/mistral-large-4-1t-a52b via NVIDIA NIM)",
+    "model_version": "mistral-large-4-1t-a52b",
+    "tokens": 0,
+    "tokens_note": "not tracked by the harness; session log available on request",
+    "wall_seconds": 3600
+  },
+  "outcome": "unsolved",
+  "report": "docs/attempts/2026-11-26-mistral-large-4-rotate-1.md",
+  "rung_digest": "c7fef43755234b4b",
+  "rung_id": "L2.R2.rotate-1",
+  "schema": "malbolge-rungs.attempt.v1",
+  "solver": {
+    "display": "Mistral Large 4 (OpenCode)",
+    "harness": "opencode",
+    "harness_short": null,
+    "harness_url": null,
+    "model": "mistral-large-4-1t-a52b",
+    "notes": "non-frontier model (NVIDIA NIM) driving the build/verify loop; ties the board best on this rung",
+    "provider": "NVIDIA NIM",
+    "type": "llm-agent"
+  },
+  "summary": "Independent rebuild of the walk family from scratch: exact stride-S transfer DP (dpk3) + flexible pin-nav assembler (emit2.py). Best assembled candidate 62/256 native (256 bytes, <=24 steps/case), matching the Fable 5 record. New measured walls this run: stride-2/3 walks cap at 59/49 (window leaves the choosable <256 zone faster than sharing relaxes); premix rotr^7 with a real ~21-cell gadget scores 61 assembled (free-space 77); post-chains over the DP-optimal walk (crz/rot/finb/swp genomes) cannot exceed 62."
+}
