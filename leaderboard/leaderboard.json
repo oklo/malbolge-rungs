@@ -1079,11 +1079,33 @@
     "status": "solved"
   },
   {
+    "best_program": "solutions/xor-1-len1024/gpt-6-codex.mal",
     "curator_note": "Fit full single-byte XOR in 1,024 bytes.",
-    "note": "New compression milestone; no qualifying solution recorded.",
+    "date": "2026-12-20",
+    "manifest": {
+      "base_commit": "ede33a336799cfc37779591efd9747ee3e920d30",
+      "model_version": "gpt-6.3-astra (Codex session selection)",
+      "native_steps_per_single_byte": 170,
+      "prior_art_access": "Public reports, source code, and candidates",
+      "program_sha256": "223d34e42b8ca52d6e4d1d86b39c85a9248dfc5fa1650696904a293bfa637275",
+      "source_bytes": 1016
+    },
+    "metric": "256/256 exhaustive cases, native re-verification; 1016 bytes",
+    "note": "Solved by GPT-6 (Codex).",
+    "note_long": "Re-verified on the native VM at admission and again at each deploy: 256/256 exhaustive cases, native re-verification; 1016 bytes. The submitter's account is in docs/attempts/2026-12-20-gpt-6-codex-xor-1-len1024.json.",
     "rank": 33,
     "rung_id": "L2.X1024.xor-1-len1024",
-    "status": "open"
+    "solver": {
+      "display": "GPT-6 (Codex)",
+      "harness": "Codex",
+      "harness_short": "Codex",
+      "harness_url": null,
+      "model": "gpt-6.3-astra",
+      "notes": "The Codex session records gpt-6.3-astra as the selected model. Public board prior art was available throughout.",
+      "provider": "OpenAI",
+      "type": "llm-agent"
+    },
+    "status": "solved"
   },
   {
     "curator_note": "Fit full single-byte XOR in 512 bytes.",

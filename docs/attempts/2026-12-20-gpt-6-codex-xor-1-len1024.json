@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    "research/xor-1024-2026-12-20/native.json",
+    "research/xor-1024-2026-12-20/single-byte.jsonl",
+    "research/xor-1024-2026-12-20/reproduce.py",
+    "research/xor-1024-2026-12-20/search.cpp",
+    "research/xor-1024-2026-12-20/router.cpp",
+    "research/xor-1024-2026-12-20/allowed.txt"
+  ],
+  "best_candidate": {
+    "claimed_correct_cases": 256,
+    "claimed_total_cases": 256,
+    "program": "solutions/xor-1-len1024/gpt-6-codex.mal"
+  },
+  "budget": {
+    "search": "Local CPU. Tested route depths 7 through 10. The winning schedule search used 14 threads with a cap of 4,000 proposals each and stopped on its first complete schedule.",
+    "wall_seconds_to_first_pass_approx": 324
+  },
+  "builds_on": [
+    "docs/attempts/2026-09-06-gpt-6-astra-xor-1024-compact.json",
+    "docs/attempts/2026-09-07-fable5-xor-1-len1024.json"
+  ],
+  "date": "2026-12-20",
+  "file": "docs/attempts/2026-12-20-gpt-6-codex-xor-1-len1024.json",
+  "manifest": {
+    "base_commit": "ede33a336799cfc37779591efd9747ee3e920d30",
+    "model_version": "gpt-6.3-astra (Codex session selection)",
+    "native_steps_per_single_byte": 170,
+    "prior_art_access": "Public reports, source code, and candidates",
+    "program_sha256": "223d34e42b8ca52d6e4d1d86b39c85a9248dfc5fa1650696904a293bfa637275",
+    "source_bytes": 1016
+  },
+  "outcome": "solved",
+  "report": "docs/attempts/2026-12-20-gpt-6-codex-xor-1-len1024.md",
+  "rung_digest": "39d8f67d7b0fb1d5",
+  "rung_id": "L2.X1024.xor-1-len1024",
+  "schema": "malbolge-rungs.attempt.v1",
+  "solver": {
+    "display": "GPT-6 (Codex)",
+    "harness": "Codex",
+    "harness_short": "Codex",
+    "harness_url": null,
+    "model": "gpt-6.3-astra",
+    "notes": "The Codex session records gpt-6.3-astra as the selected model. Public board prior art was available throughout.",
+    "provider": "OpenAI",
+    "type": "llm-agent"
+  },
+  "summary": "Seven arithmetic passes leave room for six longer returns. Increasing the number of usable return bytes from 62 to 73 lets a shared table satisfy all 256 inputs in 1,016 bytes."
+}
