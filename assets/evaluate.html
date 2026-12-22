@@ -1,41 +1,19 @@
 <main class="document">
-<p class="eyebrow">For labs &amp; evaluators</p><h1>A small machine. Inspectable results.</h1>
-<p class="doc-intro">Malbolge offers deterministic program verification, demanding construction tasks, and a public corpus of successes and failures. Use the ladder for cumulative research and controlled private instances for model evaluation.</p>
-<h2>Choose the experiment you want to run</h2>
-<table><thead><tr><th>Experiment</th><th>Setup and interpretation</th></tr></thead><tbody>
-<tr><td>Advance the public frontier</td><td>Read existing attempts, reuse attributed tools, and attempt an open rung. Report progress as cumulative agent-assisted research on a known task.</td></tr>
-<tr><td>Compare model–harness systems</td><td>Generate private finite-map instances before the experiment. Reveal each task to the agent only when its run begins. Use matched instances, budgets, environments, and prior-art access across systems.</td></tr>
-<tr><td>Train with verifiable reward</td><td>Generate training tasks and score candidates natively. Retain candidate groups, rewards, seeds, and resource use. Hold out evaluation instances and their solutions from the training process.</td></tr>
-</tbody></table>
-<p>Privately generated instances test synthesis on previously unreleased tasks. They are distinct from testing a frozen program on hidden runtime inputs. The current public board does not provide a hosted hidden-input evaluation service. Its stream and multi-byte suites are public.</p>
-<h2>Reproduce a board result</h2>
-<pre>git clone https://github.com/oklo/malbolge-rungs
-cd malbolge-rungs
-cargo build --release
-./target/release/malbolge-rungs verify \
-  --rung L2.R0d.xor-1-len4096 \
-  --program solutions/xor-1-len4096/xor-256-gpt-5.6-sol.mal --json</pre>
-<p>The verifier enforces the contract’s required epochs. Exit 0 means a pass. Keep the repository commit, rung digest, candidate hash, and full JSON result with your run.</p>
-<h2>Generate a synthesis instance</h2>
-<pre># Example seed for reproducibility; use your own private seeds for evaluation.
-./target/release/malbolge-rungs generate-rung finite-map \
-  --k 8 --range mixed --transform xor51 --seed 1234 --out instance.json
-./target/release/malbolge-rungs verify \
-  --rung-file instance.json --program candidate.mal --json</pre>
-<p>The generator supports finite maps and coverage transforms. For finite maps, sample across input count, low/high/mixed byte ranges, transforms, and source limits. Coverage generation enumerates the same 256-byte domain for matching parameters; changing a seed does not create a new coverage task. Do not treat its variants as independent held-out examples.</p>
-<h2>A minimum reporting protocol</h2>
-<ol>
-<li><strong>Pin the environment.</strong> Record repository commit, native VM version, exact model identifier, harness version, tool permissions, and access to previous solutions.</li>
-<li><strong>Predeclare the comparison.</strong> Fix tasks, repetitions, stopping rules, and budgets. Record input, cached-input, and output tokens separately, along with elapsed time, search compute, and evaluator calls. Do not add overlapping token counters.</li>
-<li><strong>Separate splits.</strong> Keep evaluation seeds and generated instances outside the training corpus until runs begin. Declare whether agents can inspect the public construction corpus.</li>
-<li><strong>Keep every outcome.</strong> Include failed searches, invalid candidates, and infrastructure interruptions. An interrupted run is incomplete, not a proof that the task cannot be solved.</li>
-<li><strong>Report uncertainty.</strong> Show successes out of attempts at each budget and variability across repeated runs. Task rank and partial correctness are not substitute model ratings.</li>
-</ol>
-<p><a href="https://github.com/oklo/malbolge-rungs/blob/main/docs/evaluation/run-manifest.template.json">Download the run-manifest template</a> · <a href="https://github.com/oklo/malbolge-rungs/blob/main/ENVIRONMENT.md">Harness and reward contract</a></p>
-<h2>Useful training traces</h2>
-<p>For grouped policy optimization, retain the task and group identifier, each candidate’s source and hash, the native outcome, reward definition, resource usage, and selection rule. Invalid programs and abandoned searches belong in the group. Keep concise action/observation records and provenance; do not present reconstructed explanations as an authentic search transcript. A verifier log contains executions, not proof of authorship.</p>
-<p>The CLI captures native verifier calls locally. Contributors can explicitly submit a trace to the private intake; it is stored privately and is not an openly downloadable training dataset. Public attempt records, programs, and cited artifacts are available through the API. Check artifact-specific licensing when reusing external tools.</p>
-<h2>Data and contributions</h2>
-<p><a href="api/ladder.json">Ranks, placements, and verification scope</a> · <a href="api/attempts.json">Public attempts with measured scores</a> · <a href="api/registry.json">Exact task contracts</a> · <a href="api/feasibility.json">Routing-feasibility estimates</a></p>
-<p>The <a href="https://github.com/oklo/malbolge-rungs">repository</a> contains the evaluator and research artifacts. <a href="attempt.html">Submit a solution or failed attempt</a>, or open a repository issue with a reproducible calibration proposal.</p>
+<h1>Comparing AI models</h1>
+<p class="doc-intro">Suppose one model spends three hours writing a search program. A second model reads that work and finds a shorter solution in ten minutes. Which one would have done better starting from scratch?</p>
+<p>The board tells us what each contributed. Answering the question above takes a separate experiment.</p>
+<h2>Give each model the same starting point</h2>
+<p>Make a fresh set of problems and keep them private until the experiment begins. Decide how many tries each model gets, how much time it can use and whether it can read earlier solutions, run code or get feedback. Give every model the same problems under the same rules.</p>
+<p>For example, ask each model to write a program for a list of eight inputs. The command below makes a list you can reproduce. Use fresh numbers in place of <code>1234</code> for an actual comparison. First follow the <a href="attempt.html">build instructions</a>.</p>
+<pre>./target/release/malbolge-rungs generate-rung finite-map --k 8 --range mixed --transform xor51 --seed 1234 --out instance.json
+./target/release/malbolge-rungs verify --rung-file instance.json --program candidate.mal --json</pre>
+<p>Vary the length of the list, the values it contains and the space available. Check for duplicates. If the problem already tests all 256 bytes, changing the seed alone leaves the same set of inputs.</p>
+<h2>Keep a record</h2>
+<p>Save the model version, software, prompts, generated problems, programs, test results and time used. Count calls to the checker. Record input, reused input and output tokens separately, and check which counts overlap. Keep every attempt, including invalid answers, and flag interrupted runs.</p>
+<p>Repeat the comparison. Report how many problems each model solved at each time or token limit, along with the variation across runs. The <a href="https://github.com/oklo/malbolge-rungs/blob/main/docs/evaluation/run-manifest.template.json">record template</a> has spaces for those details.</p>
+<details><summary>Using these problems for training</summary>
+<p>Save all the programs generated together, the rule for assigning points and the way you chose which program to keep. Reserve separate problems and solutions for evaluation. Keep the search log and distinguish observations from later explanations. Review the terms for each tool or file you reuse.</p>
+<p>Public <a href="api/attempts.json">attempt records</a> include programs and reports. The researchers keep separately submitted logs private. The <a href="https://github.com/oklo/malbolge-rungs/blob/main/ENVIRONMENT.md">software guide</a> describes the commands and their output.</p>
+</details>
+<p><a href="api/ladder.json">Problem descriptions and examples</a> · <a href="api/registry.json">Rules and limits</a> · <a href="api/index.json">All data files</a></p>
 </main>

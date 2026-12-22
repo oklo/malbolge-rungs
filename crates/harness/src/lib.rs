@@ -5,6 +5,7 @@ pub mod admit;
 pub mod attempts;
 pub mod challenge;
 pub mod dispatch;
+pub mod experiments;
 pub mod fspath;
 pub mod generate;
 pub mod hashing;

@@ -46,6 +46,8 @@ struct PrivateRungStats {
 #[derive(Clone, Debug, Default, Serialize)]
 pub struct RungAggregate {
     pub attempts: u64,
+    pub rejected: u64,
+    pub over_limit: u64,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub best_correct: Option<u32>,
     #[serde(skip_serializing_if = "Option::is_none")]
@@ -88,7 +90,10 @@ pub fn compute_aggregates(public: &[AttemptRecord]) -> BTreeMap<String, RungAggr
         // exact for anything admitted under the current contract, but possibly
         // stale across a contract change and forgeable in a hostile record —
         // so a claim that does not reproduce natively contributes nothing.
-        if let Some(o) = &rec.observed {
+        if let Some(r) = rec.replay.as_ref().filter(|r| r.rejected.is_some()) {
+            agg.rejected += 1;
+            agg.over_limit += u64::from(r.over_limit);
+        } else if let Some(o) = &rec.observed {
             agg.record_best(o.correct_cases, o.total_cases);
         }
         agg.record_latest(&rec.date);

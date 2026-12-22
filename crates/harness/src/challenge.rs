@@ -114,7 +114,7 @@ fn derive_expected_output(seed: &Hash32, input: &[u8], index: u32, rung: &Rung) 
     }
 }
 
-fn transform_bytes(input: &[u8], transform: Transform) -> Vec<u8> {
+pub(crate) fn transform_bytes(input: &[u8], transform: Transform) -> Vec<u8> {
     match transform {
         Transform::Identity => input.to_vec(),
         Transform::Reverse => input.iter().rev().copied().collect(),

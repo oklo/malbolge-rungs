@@ -1,5 +1,7 @@
 # Ladder methodology — September 2026 revision
 
+This note records how we chose the order in September. See the [current scoring guide](https://oklo.github.io/malbolge-rungs/methodology.html) for the rules and examples.
+
 The public board is one curriculum from reference programs to open research
 challenges. `leaderboard/leaderboard.json` supplies stable display ranks;
 `leaderboard/ladder.json` supplies names, six difficulty groups, and a rationale
@@ -26,9 +28,9 @@ model-comparison data.
 
 ## The single ordering
 
-1. **Foundations.** Halt and fixed copying. Preserve canonical/tool baselines,
-   duplicate conformance slots, and their actual provenance. These establish
-   the floor without inventing earlier-model results.
+1. **Foundations.** Halt and fixed copying. Keep the example programs and the ones
+   made with HeLL-Lite. The first few problems repeat some of the same
+   tests. Each credits the program or tool that produced the answer.
 2. **Input-dependent construction.** Finite maps, a native ternary transform,
    two-byte reversal, and public lookups. Routing difficulty, verified
    constructions, and space pressure inform placement. Different input sets

@@ -1,0 +1,44 @@
+<main class="document">
+<h1>What did the program get right?</h1>
+<p class="doc-intro">Two programs on the board both scored zero. One of them gets 78 answers right when you try every possible pair of bytes. The other gets 116.</p>
+<p>The board tries every first byte, with just a few examples of what follows. Neither program got a whole answer right on those longer inputs. We tried all 65,536 pairs separately, giving the programs exactly two bytes each time. These extra tests leave the board scores unchanged.</p>
+<h2>Where the second byte gets difficult</h2>
+<table><thead><tr><th>Program</th><th>Board</th><th>First byte right</th><th>Second byte right</th><th>Both right</th></tr></thead>
+<tbody><tr><td><a href="s/L3.R2.mixed-transform-small.html">#37 · Swap halves</a></td><td>0/768</td><td>16,128</td><td>262</td><td>78</td></tr>
+<tr><td><a href="s/L2.R3.xor-2-multicase.html">#38 · XOR</a></td><td>0/512</td><td>16,896</td><td>458</td><td>116</td></tr></tbody></table>
+<p>Each program stopped cleanly on 62,464 pairs. The three columns on the right count only those runs. The interesting question is how to do the calculation a second time after the first has changed the instructions.</p>
+<details><summary>Run these tests yourself</summary>
+<p>After you <a href="attempt.html">build the software</a>, run these commands from the malbolge-rungs directory. Each reports counts by position. A partial result ends with an error exit code. The program files below are the ones we tested on 21 December 2026.</p>
+<pre>cargo run --release --example practice -- swap-pair research/mixed-transform-small/cand-mts.mal
+cargo run --release --example practice -- xor-pair research/xor-2-multicase/cand-k5-o16-m3.mal</pre>
+</details>
+<h2>Can you copy up to two bytes?</h2>
+<p>Try a shorter version of <a href="s/L6.S0.cat.html">#41</a>. If the input is empty, stop. If there’s a byte, print it. If there’s a second byte, print that too. Then stop. The program has to work out how many bytes it received.</p>
+<p>We tried an <a href="https://github.com/oklo/malbolge-rungs/blob/main/docs/attempts/2026-08-11-claude-push-cat.md">earlier program</a> that takes 6,900 bytes. It recognized empty input and copied all 256 possible single bytes. On every pair it copied the first byte and stopped too soon.</p>
+<p>For this experiment the file can be up to 8,192 bytes long. Each run gets 65,536 steps. The checker tries all 65,793 inputs and reports each length separately. Try <code>reverse-short</code> to print the bytes in reverse order.</p>
+<pre>cargo run --release --example practice -- copy-short research/cat-push/cand.mal</pre>
+<h2>What if the last byte changes?</h2>
+<p>On each of the four long-input problems, the first two bytes happen to identify every test. We made another set of <a href="api/stream-examples.json">81 examples</a> that keep the beginning the same and change the ending. Some inputs end after a single byte. Others agree for 254 bytes and differ only at the last one. One input is empty.</p>
+<p>Use <code>copy</code>, <code>length</code>, <code>sum</code> or <code>reverse</code> to run the same inputs through each task. The usual limits of 4,096 bytes and 262,144 steps apply. Save your program as <code>candidate.mal</code> and run the following command.</p>
+<pre>cargo run --release --example practice -- length candidate.mal</pre>
+<details><summary>Try other variations</summary>
+<p>Replace <code>length</code> above with a name from the table. These practice problems give you room to get the arithmetic working before you start saving space.</p>
+<table><thead><tr><th>Name</th><th>What to try</th><th>Bytes</th><th>Steps</th></tr></thead>
+<tbody>
+<tr><td>rotate</td><td>Rotate one byte left by one bit. Try all 256 values.</td><td>4,096</td><td>2,048</td></tr>
+<tr><td>swap</td><td>Exchange the two halves of one byte. Try all 256 values.</td><td>4,096</td><td>2,048</td></tr>
+<tr><td>xor-roomy</td><td>Apply XOR 0x51 to each byte in every pair.</td><td>4,096</td><td>16,384</td></tr>
+<tr><td>swap-four, xor-four</td><td>Try four equal bytes, two alternating values, then a single change at each position. There are 1,532 tests.</td><td>4,096</td><td>16,384</td></tr>
+</tbody></table></details>
+<h2>How much space does XOR take?</h2>
+<p>These programs all try to flip the same three bits in a byte. For each file size we show the highest score we measured on the problem the author entered. Select a name to read the program. The tests cover all 256 first bytes, though the bytes that follow can vary from problem to problem.</p>
+<!--xor-progress-->
+<h2>How many problems can one program solve?</h2>
+<p>We took the 1,016-byte program from <a href="s/L2.X1024.xor-1-len1024.html">#33</a> and ran it on every problem from #23 to #32. It passed all ten. The earlier programs remain on the board so you can follow the history of the work.</p>
+<p>Two programs written for <a href="s/L2.R0.xor-1.html">#36</a> each got 68 of 256 right when we tried them on <a href="s/L2.X512.xor-1-len512.html">#34</a>. Both programs fit in 256 bytes. That leaves another 256 bytes to work with.</p>
+<details><summary>Repeat the checks</summary>
+<pre>B=./target/release/malbolge-rungs
+$B verify --rung L2.X512.xor-1-len512 --program research/xor-1/cand.mal --program docs/attempts/2026-09-05-fable5-xor-1.best.mal --json
+$B verify --rung L2.X2048.xor-1-len2048 --program solutions/xor-1-len1024/gpt-6-codex.mal --json</pre>
+<p>Use the problem IDs in the <a href="api/ladder.json">full list</a> to try the other limits. Each problem gets its own test inputs.</p></details>
+</main>

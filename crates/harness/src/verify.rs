@@ -49,7 +49,7 @@ pub struct VerifyOutcome {
     pub epochs: Vec<EpochResult>,
 }
 
-fn limits_for(rung: &Rung) -> ClassicExecutionLimits {
+pub(crate) fn limits_for(rung: &Rung) -> ClassicExecutionLimits {
     ClassicExecutionLimits {
         max_steps: rung.max_steps_per_case,
         max_output_len: rung.max_output_len,

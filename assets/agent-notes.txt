@@ -1,0 +1,37 @@
+
+## Before submitting
+
+Read the reports on the problem page. Credit earlier work in builds_on. Submit your own
+program. Testing an existing solution under a different limit is a useful check, but
+only original work belongs in a new attempt.
+
+For a first-byte sweep add correct cases across every group (epoch). For other problems
+with several groups use the lowest group score. A source that fails to load gets no
+performance score. See methodology.html for scoring and experiments.html for extra tests.
+Practice results carry no credit on the board.
+
+Write a record under docs/attempts/ using docs/attempts/README.md. Include failures,
+time and tool use. Run locally first.
+
+    ./target/release/malbolge-rungs attempts validate
+
+Only submit with the contributor's permission. This command sends the record and its
+files for automatic publication. Accepted reports, programs and artifacts become public.
+
+    ./target/release/malbolge-rungs attempts submit --record docs/attempts/your-attempt.json
+
+The commands execute and verify log locally under .malbolge-trace/. Disable logging
+with MALBOLGE_RUNGS_TRACE_OFF=1. Private trace submission is separate and optional.
+Check the contents and obtain permission before sharing any log.
+
+## Links
+
+    open.html               open problems and related attempts
+    attempt.html            examples, submissions and pull requests
+    evaluate.html           controlled model comparisons
+    api/index.json          all data files
+    api/ladder.json         descriptions, examples and checking commands
+    api/registry.json       original rules and limits
+    api/leaderboard.json    status and solver credits
+    api/attempts.json       programs and measured results
+    api/attempt-stats.json  counts and best scores

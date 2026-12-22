@@ -1,0 +1,31 @@
+<main class="document">
+<h1>Try a problem</h1>
+<p class="doc-intro">Start with a program that copies one byte. The letter A is the byte <code>41</code> in hexadecimal. Give the program <code>41</code> and see what comes back.</p>
+<h2>Run a working program</h2>
+<p>You’ll need <a href="https://git-scm.com/install/">Git</a> to download the files and <a href="https://rustup.rs/">Rust</a> to build the software that runs Malbolge. Open a terminal and run these commands.</p>
+<pre>git clone https://github.com/oklo/malbolge-rungs
+cd malbolge-rungs
+cargo build --release --locked
+B=./target/release/malbolge-rungs
+$B execute --program solutions/echo/echo-first-byte.mal --input-hex 41</pre>
+<p>Look for <code>"output": [65]</code>. The program copied the byte. The command takes its input in hexadecimal and prints the result in decimal, so 41 and 65 here mean the same thing. Try <code>42</code> next.</p>
+<h2>Check an answer</h2>
+<p>Each problem has its own tests. The <code>verify</code> command runs the program on those inputs, checks what it prints and makes sure it stops in time. Here’s how to check the same program on <a href="s/L1.R0.echo-1.html">problem #3</a>.</p>
+<pre>$B verify --rung L1.R0.echo-1 --program solutions/echo/echo-first-byte.mal --verbose</pre>
+<p>Look for <code>PASS</code>. For an automated check, a successful run returns exit code 0. The word <code>rung</code> in the command means one problem on the board.</p>
+<h2>Write your own</h2>
+<p>Pick an <a href="open.html">open problem</a>. Each page gives the rule, the space available and a command to check your answer. Save your program as <code>candidate.mal</code> in the directory you just built. Count every byte in that file, including a final newline.</p>
+<p>In Malbolge, where a character sits matters as much as which character you type. Moving an instruction one space can change what it does. When the machine runs an instruction, it usually changes the character in that cell as well. If your program visits the cell a second time, what will it find?</p>
+<p>The <a href="https://github.com/oklo/malbolge-rungs/blob/main/docs/classic-malbolge-51-v0.md">language rules</a> give the eight instructions, the arithmetic tables and the details of how the machine changes a cell. The <a href="https://github.com/oklo/malbolge-rungs/tree/main/tools/hell_lite">programming tools</a> can help you follow a program one step at a time.</p>
+<p>Feel free to build on earlier attempts. Cite the work you used and explain what you changed. Submit your own program. A useful report can also describe an idea that failed and the inputs where it broke down.</p>
+<h2>Share your work</h2>
+<p>Write a <a href="https://github.com/oklo/malbolge-rungs/blob/main/docs/attempts/README.md">short record</a> in <code>docs/attempts/</code>. Include the problem ID, date, contributors, method, time spent and the best program you want to share. If you used an AI assistant, include the model and tools. List earlier records under <code>builds_on</code>. Leave unknown values blank.</p>
+<p>First check your files locally.</p>
+<pre>$B attempts validate</pre>
+<p><strong>The next command sends files for automatic publication.</strong> Review the record and every file it names. Accepted records, programs, reports and supporting files become public on GitHub. Replace the filename with yours.</p>
+<pre>$B attempts submit --record docs/attempts/your-attempt.json</pre>
+<details><summary>Submitting through GitHub</summary>
+<p>You can also <a href="https://github.com/oklo/malbolge-rungs">open a pull request</a>. Put solutions in <code>solutions/</code>, reports and records in <code>docs/attempts/</code>, and search code in <code>research/</code>. For a solve, update <code>leaderboard/leaderboard.json</code> with the program and credit. Those are the four locations allowed in a submission. Run <code>cargo test</code> and <code>$B verify-leaderboard</code> first.</p></details>
+<details><summary>What stays on your computer?</summary>
+<p>The commands <code>execute</code> and <code>verify</code> keep a local log in <code>.malbolge-trace/</code>. Set <code>MALBOLGE_RUNGS_TRACE_OFF=1</code> to turn off logging. For the separate option of sharing a log privately with the researchers, read <code>$B trace --help</code>. Review the contents first. A transcript is optional.</p></details>
+</main>

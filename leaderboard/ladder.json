@@ -1,397 +1,397 @@
 {
   "schema": "malbolge-rungs.ladder.v1",
-  "revision": "2026-09-05",
-  "ordering": "Editorial curriculum, easiest to frontier; not a measured model ranking or equal-interval scale. Status changes do not reorder tasks.",
+  "revision": "2026-12-21",
+  "ordering": "The numbers give a suggested order for trying the problems. Each problem keeps its number when someone solves it.",
   "bands": [
     {
       "id": "foundations",
       "number": "1",
-      "title": "Foundations",
-      "description": "Load, halt, and copy fixed amounts of input. Canonical programs and early tool baselines establish the floor."
+      "title": "First programs",
+      "description": "Start by stopping without printing anything. Then read and copy one, two or four bytes."
     },
     {
       "id": "construction",
       "number": "2",
-      "title": "Input-dependent construction",
-      "description": "Route inputs, realize small maps, and fit public lookup tables. Placement across these tasks is an editorial estimate."
+      "title": "Changing the output",
+      "description": "Write a program that gives a different answer for each input in a list. Some lists use a rule. Others give the answers in a table."
     },
     {
       "id": "coverage",
       "number": "3",
-      "title": "Coverage to full XOR",
-      "description": "Increase byte coverage, then reach all 256 first-byte values. Several milestones share a winning program."
+      "title": "XOR on more inputs",
+      "description": "XOR compares two numbers one bit at a time. A bit in the answer is 1 when the two bits differ. Here the second number is always 81 (hex 51)."
     },
     {
       "id": "compact",
       "number": "4",
-      "title": "Compact arithmetic",
-      "description": "Compress full XOR and solve a neighboring 256-byte rotation task. The XOR size ordering follows from nested limits."
+      "title": "One byte, less space",
+      "description": "Can you get all 256 answers right in half the space? The rotation problem asks you to move each bit one place to the left."
     },
     {
       "id": "multibyte",
       "number": "5",
-      "title": "Multiple-byte transforms",
-      "description": "Transform several bytes within tight limits. Cross-task placement is provisional; first-byte sweeps do not enumerate all byte tuples."
+      "title": "Several bytes",
+      "description": "Apply the same operation to two or four bytes in a row. The program must get every byte right and preserve their order."
     },
     {
       "id": "streams",
       "number": "6",
-      "title": "Variable-length programs",
-      "description": "Handle streams with an unknown endpoint: copy, count, accumulate, then reverse. These frontier placements await successful constructions."
+      "title": "Reading to the end",
+      "description": "The program gets a string of bytes of unknown length. It has to recognize when the input runs out."
     }
   ],
   "rungs": [
     {
       "rung_id": "L0.R0.hello-world",
       "band": "foundations",
-      "title": "Halt without output",
-      "summary": "Load a valid program and stop cleanly.",
+      "title": "Stop without printing",
+      "summary": "Stop as soon as the program starts. Leave the output empty.",
       "calibration": "baseline",
-      "rationale": "Verified canonical or tool baseline. Similar slots are retained for historical continuity."
+      "rationale": "This is the shortest example of a program that stops cleanly."
     },
     {
       "rung_id": "L0.R1.echo-1-demo",
       "band": "foundations",
-      "title": "Echo one byte · demo",
-      "summary": "Copy one input byte; canonical baseline.",
+      "title": "Copy one byte · example",
+      "summary": "Read the first byte, print it unchanged and stop.",
       "calibration": "baseline",
-      "rationale": "Verified canonical or tool baseline. Similar slots are retained for historical continuity."
+      "rationale": "Use the example program to check your setup."
     },
     {
       "rung_id": "L1.R0.echo-1",
       "band": "foundations",
-      "title": "Echo one byte",
-      "summary": "Copy one input byte and halt.",
+      "title": "Copy one byte",
+      "summary": "Read the first byte, print it unchanged and stop.",
       "calibration": "baseline",
-      "rationale": "Verified canonical or tool baseline. Similar slots are retained for historical continuity."
+      "rationale": "This repeats the first example under its original problem number."
     },
     {
       "rung_id": "L2.R1.reverse-1",
       "band": "foundations",
-      "title": "Reverse one byte · identity",
-      "summary": "A one-byte reversal leaves the byte unchanged.",
+      "title": "Reverse one byte",
+      "summary": "A single byte stays in place when you reverse the order. Copy it and stop.",
       "calibration": "baseline",
-      "rationale": "Verified canonical or tool baseline. Similar slots are retained for historical continuity."
+      "rationale": "This version checks every possible first byte."
     },
     {
       "rung_id": "L1.R1.echo-2",
       "band": "foundations",
-      "title": "Echo two bytes",
-      "summary": "Copy two bytes in order.",
+      "title": "Copy two bytes",
+      "summary": "Read the first two bytes. Print them in order and stop.",
       "calibration": "baseline",
-      "rationale": "Verified canonical or tool baseline. Similar slots are retained for historical continuity."
+      "rationale": "The program has to read twice."
     },
     {
       "rung_id": "L1.R3.echo-2-multicase",
       "band": "foundations",
-      "title": "Echo two bytes · multiple cases",
-      "summary": "The same echo program must pass additional cases.",
+      "title": "Copy two bytes · two tests",
+      "summary": "Copy the first two bytes in order and stop. Both tests must pass.",
       "calibration": "baseline",
-      "rationale": "Verified canonical or tool baseline. Similar slots are retained for historical continuity."
+      "rationale": "The second test gives the program a different input."
     },
     {
       "rung_id": "L1.R2.echo-4",
       "band": "foundations",
-      "title": "Echo four bytes",
-      "summary": "Extend fixed-width copying to four bytes.",
+      "title": "Copy four bytes",
+      "summary": "Copy the first four bytes in order and stop.",
       "calibration": "baseline",
-      "rationale": "Verified canonical or tool baseline. Similar slots are retained for historical continuity."
+      "rationale": "Repeat the read and print instructions four times."
     },
     {
       "rung_id": "L2.FM0.xor51-map2",
       "band": "construction",
-      "title": "XOR map · 2 inputs",
-      "summary": "Map two published input bytes to their XOR targets.",
+      "title": "XOR · 2 inputs",
+      "summary": "For each listed byte, print that byte XOR 0x51 and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The list fixes which inputs count. Changing the values can change how much code a solution needs."
     },
     {
       "rung_id": "L2.FM1.xor51-map4",
       "band": "construction",
-      "title": "XOR map · 4 inputs",
-      "summary": "Route four published inputs to distinct answers.",
+      "title": "XOR · 4 inputs",
+      "summary": "For each listed byte, print that byte XOR 0x51 and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The list fixes which inputs count. Changing the values can change how much code a solution needs."
     },
     {
       "rung_id": "L2.R0c.crazy-mask-1",
       "band": "construction",
-      "title": "Native ternary transform",
-      "summary": "Apply the machine’s crazy operation with a fixed mask.",
+      "title": "Combine two numbers in base three",
+      "summary": "Apply Malbolge’s “crazy” operation to the first byte and 81, in that order. Print the remainder after division by 256 and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "This uses an operation built into Malbolge. The other arithmetic problems require combinations of instructions."
     },
     {
       "rung_id": "L3.R0.reverse-2-multicase",
       "band": "construction",
       "title": "Reverse two bytes",
-      "summary": "Remember two input bytes and emit them in reverse order.",
+      "summary": "Read two bytes, print the second and then the first, and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The program needs to remember the first byte while reading the second."
     },
     {
       "rung_id": "L2.FM1b.xor51-map6",
       "band": "construction",
-      "title": "XOR map · 6 inputs",
-      "summary": "Expand input-dependent routing to six published inputs.",
+      "title": "XOR · 6 inputs",
+      "summary": "For each listed byte, print that byte XOR 0x51 and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The list fixes which inputs count. Changing the values can change how much code a solution needs."
     },
     {
       "rung_id": "L2.FM1c.xor51-map7a",
       "band": "construction",
-      "title": "XOR map · 7 inputs A",
-      "summary": "Add a seventh input to the six-input map.",
+      "title": "XOR · 7 inputs A",
+      "summary": "For each listed byte, print that byte XOR 0x51 and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The list fixes which inputs count. Changing the values can change how much code a solution needs."
     },
     {
       "rung_id": "L2.FM1d.xor51-map7b",
       "band": "construction",
-      "title": "XOR map · 7 inputs B",
-      "summary": "A different seventh input crowds the known routing layouts.",
+      "title": "XOR · 7 inputs B",
+      "summary": "For each listed byte, print that byte XOR 0x51 and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The list fixes which inputs count. Changing the values can change how much code a solution needs."
     },
     {
       "rung_id": "L2.FM2.xor51-map8",
       "band": "construction",
-      "title": "XOR map · 8 inputs",
-      "summary": "Fit the full eight-input routing construction.",
+      "title": "XOR · 8 inputs",
+      "summary": "For each listed byte, print that byte XOR 0x51 and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The list fixes which inputs count. Changing the values can change how much code a solution needs."
     },
     {
       "rung_id": "L4.R0.hash-prefix-1",
       "band": "construction",
-      "title": "Public lookup · 5 rows",
-      "summary": "Fit five public input/target rows; one output byte per row.",
+      "title": "Look up 5 answers",
+      "summary": "Find the input in the table. Print the corresponding byte and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The input and answer for every test are public. The challenge is fitting the table and the instructions into the space allowed."
     },
     {
       "rung_id": "L4.R1.hash-prefix-1-multicase",
       "band": "construction",
-      "title": "Public lookup · 15 rows",
-      "summary": "Fit fifteen public rows within 1,024 bytes.",
+      "title": "Look up 15 answers",
+      "summary": "Find the input in the table. Print the corresponding byte and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The input and answer for every test are public. The challenge is fitting the table and the instructions into the space allowed."
     },
     {
       "rung_id": "L4.R2.hash-prefix-length-pressure",
       "band": "construction",
-      "title": "Public lookup · 10 rows / 256 bytes",
-      "summary": "Fit ten public rows under a much tighter size limit.",
+      "title": "Look up 10 answers in 256 bytes",
+      "summary": "Find the input in the table. Print the corresponding byte and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The input and answer for every test are public. The challenge is fitting the table and the instructions into the space allowed."
     },
     {
       "rung_id": "L2.FM2h.xor51-map12-hi",
       "band": "construction",
-      "title": "XOR map · 12 high inputs",
-      "summary": "Route twelve published inputs from the high byte range.",
+      "title": "XOR · 12 high inputs",
+      "summary": "For each listed byte, print that byte XOR 0x51 and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The list fixes which inputs count. Changing the values can change how much code a solution needs."
     },
     {
       "rung_id": "L2.FM2l.xor51-map12-low",
       "band": "construction",
-      "title": "XOR map · 12 low inputs",
-      "summary": "Route twelve published low inputs with crowded landing addresses.",
+      "title": "XOR · 12 low inputs",
+      "summary": "For each listed byte, print that byte XOR 0x51 and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The list fixes which inputs count. Changing the values can change how much code a solution needs."
     },
     {
       "rung_id": "L2.FM3.xor51-map16",
       "band": "construction",
-      "title": "XOR map · 16 inputs",
-      "summary": "Scale the finite map to sixteen published input bytes.",
+      "title": "XOR · 16 inputs",
+      "summary": "For each listed byte, print that byte XOR 0x51 and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The list fixes which inputs count. Changing the values can change how much code a solution needs."
     },
     {
       "rung_id": "L5.R1.future-hash-prefix",
       "band": "construction",
-      "title": "Public lookup · 20 rows / two-byte outputs",
-      "summary": "Fit twenty public rows, producing two target bytes per row.",
+      "title": "Look up 20 two-byte answers",
+      "summary": "Find the input in the table. Print the corresponding two bytes and stop.",
       "calibration": "provisional",
-      "rationale": "Placement uses published constructions, routing geometry, and size pressure. Different input sets and caps prevent a strict difficulty implication."
+      "rationale": "The input and answer for every test are public. The challenge is fitting the table and the instructions into the space allowed."
     },
     {
       "rung_id": "L2.C0.xor51-cov32",
       "band": "coverage",
-      "title": "XOR coverage · 32 of 256",
-      "summary": "Raise correct-byte coverage within the stated program budget.",
+      "title": "XOR · 32 of 256",
+      "summary": "Print the input byte XOR 0x51 and stop. Each correct answer counts toward the target.",
       "calibration": "provisional",
-      "rationale": "Coverage thresholds are nested only when resource limits match. The 2,048- and 8,192-byte variants add a separate size dimension. Shared solutions are correlated evidence."
+      "rationale": "A program can pass several of these problems. Check the size limit as well as the number of answers required."
     },
     {
       "rung_id": "L2.C0a.xor51-cov34",
       "band": "coverage",
-      "title": "XOR coverage · 34 of 256",
-      "summary": "Raise correct-byte coverage within the stated program budget.",
+      "title": "XOR · 34 of 256",
+      "summary": "Print the input byte XOR 0x51 and stop. Each correct answer counts toward the target.",
       "calibration": "provisional",
-      "rationale": "Coverage thresholds are nested only when resource limits match. The 2,048- and 8,192-byte variants add a separate size dimension. Shared solutions are correlated evidence."
+      "rationale": "A program can pass several of these problems. Check the size limit as well as the number of answers required."
     },
     {
       "rung_id": "L2.C0b.xor51-cov36",
       "band": "coverage",
-      "title": "XOR coverage · 36 of 256",
-      "summary": "Raise correct-byte coverage within the stated program budget.",
+      "title": "XOR · 36 of 256",
+      "summary": "Print the input byte XOR 0x51 and stop. Each correct answer counts toward the target.",
       "calibration": "provisional",
-      "rationale": "Coverage thresholds are nested only when resource limits match. The 2,048- and 8,192-byte variants add a separate size dimension. Shared solutions are correlated evidence."
+      "rationale": "A program can pass several of these problems. Check the size limit as well as the number of answers required."
     },
     {
       "rung_id": "L2.C0c.xor51-cov40",
       "band": "coverage",
-      "title": "XOR coverage · 40 of 256",
-      "summary": "Raise correct-byte coverage within the stated program budget.",
+      "title": "XOR · 40 of 256",
+      "summary": "Print the input byte XOR 0x51 and stop. Each correct answer counts toward the target.",
       "calibration": "provisional",
-      "rationale": "Coverage thresholds are nested only when resource limits match. The 2,048- and 8,192-byte variants add a separate size dimension. Shared solutions are correlated evidence."
+      "rationale": "A program can pass several of these problems. Check the size limit as well as the number of answers required."
     },
     {
       "rung_id": "L2.C0d.xor51-cov48",
       "band": "coverage",
-      "title": "XOR coverage · 48 of 256",
-      "summary": "Raise correct-byte coverage within the stated program budget.",
+      "title": "XOR · 48 of 256",
+      "summary": "Print the input byte XOR 0x51 and stop. Each correct answer counts toward the target.",
       "calibration": "provisional",
-      "rationale": "Coverage thresholds are nested only when resource limits match. The 2,048- and 8,192-byte variants add a separate size dimension. Shared solutions are correlated evidence."
+      "rationale": "A program can pass several of these problems. Check the size limit as well as the number of answers required."
     },
     {
       "rung_id": "L2.C1.xor51-cov64",
       "band": "coverage",
-      "title": "XOR coverage · 64 of 256",
-      "summary": "Raise correct-byte coverage within the stated program budget.",
+      "title": "XOR · 64 of 256",
+      "summary": "Print the input byte XOR 0x51 and stop. Each correct answer counts toward the target.",
       "calibration": "provisional",
-      "rationale": "Coverage thresholds are nested only when resource limits match. The 2,048- and 8,192-byte variants add a separate size dimension. Shared solutions are correlated evidence."
+      "rationale": "A program can pass several of these problems. Check the size limit as well as the number of answers required."
     },
     {
       "rung_id": "L2.C0e.xor51-cov48-len2048",
       "band": "coverage",
-      "title": "XOR coverage · 48 / 2,048 bytes",
-      "summary": "Raise correct-byte coverage within the stated program budget.",
+      "title": "XOR · 48 of 256 in 2,048 bytes",
+      "summary": "Print the input byte XOR 0x51 and stop. Each correct answer counts toward the target.",
       "calibration": "provisional",
-      "rationale": "Coverage thresholds are nested only when resource limits match. The 2,048- and 8,192-byte variants add a separate size dimension. Shared solutions are correlated evidence."
+      "rationale": "A program can pass several of these problems. Check the size limit as well as the number of answers required."
     },
     {
       "rung_id": "L2.C2.xor51-cov96",
       "band": "coverage",
-      "title": "XOR coverage · 96 of 256",
-      "summary": "Raise correct-byte coverage within the stated program budget.",
+      "title": "XOR · 96 of 256",
+      "summary": "Print the input byte XOR 0x51 and stop. Each correct answer counts toward the target.",
       "calibration": "provisional",
-      "rationale": "Coverage thresholds are nested only when resource limits match. The 2,048- and 8,192-byte variants add a separate size dimension. Shared solutions are correlated evidence."
+      "rationale": "A program can pass several of these problems. Check the size limit as well as the number of answers required."
     },
     {
       "rung_id": "L2.R0d.xor-1-len4096",
       "band": "coverage",
-      "title": "Full XOR · 4,096 bytes",
-      "summary": "Produce XOR 0x51 for every first-byte value.",
+      "title": "XOR all 256 values · 4,096 bytes",
+      "summary": "Read the first byte. Print that byte XOR 0x51 and stop.",
       "calibration": "provisional",
-      "rationale": "Coverage thresholds are nested only when resource limits match. The 2,048- and 8,192-byte variants add a separate size dimension. Shared solutions are correlated evidence."
+      "rationale": "The size limit changes while the rule stays the same. Later input bytes vary between problems, so check each program on the problem it targets."
     },
     {
       "rung_id": "L2.X2048.xor-1-len2048",
       "band": "compact",
-      "title": "Full XOR · 2,048 bytes",
-      "summary": "Fit full single-byte XOR in 2,048 bytes.",
+      "title": "XOR all 256 values · 2,048 bytes",
+      "summary": "Read the first byte. Print that byte XOR 0x51 and stop.",
       "calibration": "nested-limit",
-      "rationale": "New, uncalibrated milestone. A program passing a tighter XOR size cap also passes every looser cap with the same input sweep and step limit."
+      "rationale": "The size limit changes while the rule stays the same. Later input bytes vary between problems, so check each program on the problem it targets."
     },
     {
       "rung_id": "L2.X1024.xor-1-len1024",
       "band": "compact",
-      "title": "Full XOR · 1,024 bytes",
-      "summary": "Fit full single-byte XOR in 1,024 bytes.",
+      "title": "XOR all 256 values · 1,024 bytes",
+      "summary": "Read the first byte. Print that byte XOR 0x51 and stop.",
       "calibration": "nested-limit",
-      "rationale": "New, uncalibrated milestone. A program passing a tighter XOR size cap also passes every looser cap with the same input sweep and step limit."
+      "rationale": "The size limit changes while the rule stays the same. Later input bytes vary between problems, so check each program on the problem it targets."
     },
     {
       "rung_id": "L2.X512.xor-1-len512",
       "band": "compact",
-      "title": "Full XOR · 512 bytes",
-      "summary": "Fit full single-byte XOR in 512 bytes.",
+      "title": "XOR all 256 values · 512 bytes",
+      "summary": "Read the first byte. Print that byte XOR 0x51 and stop.",
       "calibration": "nested-limit",
-      "rationale": "New, uncalibrated milestone. A program passing a tighter XOR size cap also passes every looser cap with the same input sweep and step limit."
+      "rationale": "The size limit changes while the rule stays the same. Later input bytes vary between problems, so check each program on the problem it targets."
     },
     {
       "rung_id": "L2.R2.rotate-1",
       "band": "compact",
-      "title": "Rotate one byte · 256 bytes",
-      "summary": "Rotate an input byte left by one binary bit.",
+      "title": "Rotate one byte to the left",
+      "summary": "Move each bit in the first byte one place to the left. Move the leftmost bit to the right end. Print the result and stop.",
       "calibration": "provisional",
-      "rationale": "Adjacent to compact XOR based on the September 5 attempts. Scores 62/256 and 68/256 are native observations, not comparative difficulty ratings or general ceilings."
+      "rationale": "Malbolge can rotate base-three digits. Here the program must rotate eight binary digits."
     },
     {
       "rung_id": "L2.R0.xor-1",
       "band": "compact",
-      "title": "Full XOR · 256 bytes",
-      "summary": "Fit the complete byte transform in just 256 bytes.",
+      "title": "XOR all 256 values · 256 bytes",
+      "summary": "Read the first byte. Print that byte XOR 0x51 and stop.",
       "calibration": "nested-limit",
-      "rationale": "Tightest XOR compression milestone. The verified partial candidate is a lower bound on achievable coverage; family-specific bounds do not establish global impossibility."
+      "rationale": "The size limit changes while the rule stays the same. Later input bytes vary between problems, so check each program on the problem it targets."
     },
     {
       "rung_id": "L3.R2.mixed-transform-small",
       "band": "multibyte",
-      "title": "Swap nibbles · two bytes",
-      "summary": "Swap the high and low four-bit halves of each of two bytes.",
+      "title": "Swap halves of two bytes",
+      "summary": "Swap the high and low four bits in each of the first two bytes. Print the results in order and stop.",
       "calibration": "provisional",
-      "rationale": "Provisional placement: width and program limits both vary. The interrupted September 5 campaign supplies no completed new result for this rung. A failed single-byte attempt is not an impossibility proof for this task."
+      "rationale": "Getting the first byte right leaves the problem of reading and transforming the next one."
     },
     {
       "rung_id": "L2.R3.xor-2-multicase",
       "band": "multibyte",
-      "title": "XOR two bytes · 384 bytes",
-      "summary": "Transform two input bytes and emit both results.",
+      "title": "XOR two bytes",
+      "summary": "Apply XOR 0x51 separately to each of the first two bytes. Print the results in order and stop.",
       "calibration": "provisional",
-      "rationale": "Provisional placement: width and program limits both vary. The interrupted September 5 campaign supplies no completed new result for this rung. A failed single-byte attempt is not an impossibility proof for this task."
+      "rationale": "Getting the first byte right leaves the problem of reading and transforming the next one."
     },
     {
       "rung_id": "L5.R0.future-transform",
       "band": "multibyte",
-      "title": "Swap nibbles · four bytes",
-      "summary": "Extend nibble swapping to four bytes within 1,024 bytes of code.",
+      "title": "Swap halves of four bytes",
+      "summary": "Swap the high and low four bits in each of the first four bytes. Print the results in order and stop.",
       "calibration": "provisional",
-      "rationale": "Provisional placement: width and program limits both vary. The interrupted September 5 campaign supplies no completed new result for this rung. A failed single-byte attempt is not an impossibility proof for this task."
+      "rationale": "Getting the first byte right leaves the problem of reading and transforming the next one."
     },
     {
       "rung_id": "L3.R1.xor-4-length-cap",
       "band": "multibyte",
-      "title": "XOR four bytes · 256 bytes",
-      "summary": "Transform four bytes within the tightest source budget.",
+      "title": "XOR four bytes",
+      "summary": "Apply XOR 0x51 separately to each of the first four bytes. Print the results in order and stop.",
       "calibration": "provisional",
-      "rationale": "Provisional placement: width and program limits both vary. The interrupted September 5 campaign supplies no completed new result for this rung. A failed single-byte attempt is not an impossibility proof for this task."
+      "rationale": "Getting the first byte right leaves the problem of reading and transforming the next one."
     },
     {
       "rung_id": "L6.S0.cat",
       "band": "streams",
-      "title": "Echo until EOF",
-      "summary": "Copy the entire input and halt when it ends.",
+      "title": "Copy until the input ends",
+      "summary": "Copy every byte in order and stop when the input ends.",
       "calibration": "provisional",
-      "rationale": "Provisional capability order: copying, counting, accumulation, and storage. The fixed public 81-case suite is evidence of behavior on those cases; it does not prove a loop or arbitrary-length correctness."
+      "rationale": "The output must be exactly as long as the input."
     },
     {
       "rung_id": "L6.S1.length",
       "band": "streams",
-      "title": "Count the input bytes",
-      "summary": "Emit the input length as one byte, then halt.",
+      "title": "Count the bytes",
+      "summary": "Read to the end. Print the number of bytes as a single byte and stop.",
       "calibration": "provisional",
-      "rationale": "Provisional capability order: copying, counting, accumulation, and storage. The fixed public 81-case suite is evidence of behavior on those cases; it does not prove a loop or arbitrary-length correctness."
+      "rationale": "The count must survive each new read."
     },
     {
       "rung_id": "L6.S2.checksum",
       "band": "streams",
-      "title": "Sum the input bytes",
-      "summary": "Emit the sum modulo 256, then halt.",
+      "title": "Add the bytes",
+      "summary": "Add all the input bytes. Print the remainder after division by 256 as one byte and stop.",
       "calibration": "provisional",
-      "rationale": "Provisional capability order: copying, counting, accumulation, and storage. The fixed public 81-case suite is evidence of behavior on those cases; it does not prove a loop or arbitrary-length correctness."
+      "rationale": "A total of 257 gives the byte 1."
     },
     {
       "rung_id": "L6.S3.reverse",
       "band": "streams",
-      "title": "Reverse the entire input",
-      "summary": "Store the input and emit it backwards, then halt.",
+      "title": "Reverse the input",
+      "summary": "Read to the end. Print the bytes in reverse order and stop.",
       "calibration": "provisional",
-      "rationale": "Provisional capability order: copying, counting, accumulation, and storage. The fixed public 81-case suite is evidence of behavior on those cases; it does not prove a loop or arbitrary-length correctness."
+      "rationale": "The last byte read is the first one the program must print."
     }
   ]
 }

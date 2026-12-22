@@ -40,19 +40,26 @@ pub struct Evidence {
     pub score_unit: &'static str,
 }
 pub fn evidence(r: &Rung) -> Evidence {
+    let total = r.cases * r.required_epochs();
     let (label, detail, score_unit) = match r.family {
-        Family::FiniteMap => (format!("{} fixed inputs", r.cases),
-            "Every listed one-byte input is tested. This is the complete finite-map domain.".into(), "listed inputs"),
-        Family::CoverageTransform => ("All 256 input bytes".into(),
-            format!("Every one-byte input is tested; at least {} exact outputs with a clean halt are required. Other inputs may fail.", r.required_correct()), "input bytes"),
-        Family::HashPrefix => (format!("{} public lookup rows", r.cases * r.required_epochs()),
-            "Fixed public inputs and target bytes. Targets depend on a seed the program does not receive. Passing measures finite lookup construction, not hash computation. The attempt score reports the worst epoch; all epochs must pass.".into(), "cases in worst epoch"),
-        Family::Stream => (format!("{} public stream cases", r.cases * r.required_epochs()),
-            format!("Public deterministic inputs of {}–{} bytes. Exact whole-output match and halt are required. Passing does not establish unseen-length generalization or prove iteration. The attempt score reports the worst epoch.", r.min_input_len.unwrap_or(1), r.max_input_len.unwrap_or(1)), "cases in worst epoch"),
-        _ if r.sweeps_first_byte() => ("256-value first-byte sweep".into(),
-            format!("Every first-byte value is tested for each of {} cases over 256 epochs. The remaining input bytes are public deterministic samples. This does not exhaust all input strings{}.", r.cases, if r.output_bytes > 1 { " or all multi-byte tuples" } else { " or prove suffix independence" }), "cases across the sweep"),
-        _ => ("Public example suite".into(),
-            "Fixed public examples, with exact output and halt required. Canonical copying solutions may be more general than the tested suite; the suite alone does not establish that.".into(), "cases in worst epoch"),
+        Family::FiniteMap => (format!("{} listed inputs", r.cases),
+            "The program runs once for each byte in the list. Every answer must be correct.".into(), "listed inputs"),
+        Family::CoverageTransform => ("All 256 bytes".into(),
+            format!("The checker tries every byte from 0 to 255. The program must give the right answer and stop on at least {} of them.", r.required_correct()), "inputs"),
+        Family::HashPrefix => (format!("{total} input and answer pairs"),
+            format!("The table gives all {total} answers. The checker runs {} groups of {} and reports the lowest group score. Every answer must be correct to pass.", r.required_epochs(),r.cases), "correct in the weakest group"),
+        Family::Stream => (format!("{total} strings"),
+            format!("The checker gives the program {total} strings in {} groups of {}. Each string can contain {} to {} bytes. The score shows the lowest number correct in any group. A solution must pass all {total} tests.", r.required_epochs(), r.cases,r.min_input_len.unwrap_or(1), r.max_input_len.unwrap_or(1)), "correct in the weakest group"),
+        _ if r.sweeps_first_byte() => {
+            let times=match r.cases {1=>"once".to_owned(),2=>"twice".to_owned(),n=>format!("{n} times")};
+            let tail=if r.output_bytes>1 {"The checker samples the later bytes, so some combinations go untested."} else {"Only the first byte determines the answer."};
+            (format!("{total} tests"),format!("Each of the 256 possible first bytes occurs {times}. Each input is 32 bytes long. {tail} All {total} answers must be correct."),"tests")
+        },
+        _ => {
+            let count=if total==1 {"1 required test".to_string()} else {format!("{total} required tests")};
+            let detail=if total==1 {"One correct answer and a clean stop are enough to pass. The checker tries just the input in the example."}else{"The checker runs each of the listed inputs separately. The program must give the right answer and stop each time."};
+            (count,detail.into(),"tests")
+        }
     };
     Evidence {
         label,
@@ -61,6 +68,63 @@ pub fn evidence(r: &Rung) -> Evidence {
     }
 }
 
+/// Small examples for the task pages, the command line and the JSON index.
+/// Input prefixes are sufficient for the display except for table lookups.
+#[derive(Debug, Serialize)]
+pub struct Example {
+    pub input_hex: String,
+    pub output_hex: String,
+}
+
+pub fn examples(r: &Rung) -> Vec<Example> {
+    use crate::challenge::{derive_cases, derive_seed};
+    use crate::types::Transform;
+    let ex = |input: &[u8], output: &[u8]| Example {
+        input_hex: hex::encode(input),
+        output_hex: hex::encode(output),
+    };
+    match r.family {
+        Family::Stream => {
+            let samples: &[(&[u8], &[u8])] = match r.transform {
+                Transform::Identity => &[(&[65, 0, 66], &[65, 0, 66]), (&[255], &[255])],
+                Transform::Length => &[(&[65, 0, 66], &[3]), (&[255], &[1])],
+                Transform::Checksum => &[(&[255, 2], &[1]), (&[1, 2], &[3])],
+                Transform::Reverse => &[(&[65, 0, 66], &[66, 0, 65]), (&[1, 2], &[2, 1])],
+                _ => &[],
+            };
+            samples.iter().map(|(a, b)| ex(a, b)).collect()
+        }
+        Family::Transform if r.transform != Transform::CrazyMask => {
+            let n = r.output_bytes as usize;
+            [[0, 1, 81, 255], [255, 128, 18, 171]]
+                .iter()
+                .map(|s| {
+                    let input = &s[..n];
+                    let answer = crate::challenge::transform_bytes(input, r.transform);
+                    ex(input, &answer)
+                })
+                .collect()
+        }
+        _ => {
+            let epochs = if r.family == Family::HashPrefix {
+                r.required_epochs()
+            } else {
+                1
+            };
+            (0..epochs)
+                .flat_map(|epoch| derive_cases(r, &derive_seed(&r.id, epoch), epoch))
+                .take(if r.is_coverage() { 2 } else { usize::MAX })
+                .map(|c| {
+                    let bytes = match r.family {
+                        Family::EchoPrefix | Family::Transform => r.output_bytes.max(1) as usize,
+                        _ => c.input.len(),
+                    };
+                    ex(&c.input[..bytes.min(c.input.len())], &c.expected_output)
+                })
+                .collect()
+        }
+    }
+}
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -88,12 +152,22 @@ mod tests {
         }
     }
     #[test]
-    fn partial_sweeps_and_lookups_are_not_labeled_exhaustive() {
+    fn examples_and_explanations_match_the_tests() {
         let r = crate::registry::find_rung("L3.R0.reverse-2-multicase").unwrap();
-        assert!(evidence(&r).detail.contains("does not exhaust"));
+        assert!(evidence(&r)
+            .detail
+            .contains("some combinations go untested"));
         let r = crate::registry::find_rung("L5.R1.future-hash-prefix").unwrap();
-        assert_eq!(evidence(&r).label, "20 public lookup rows");
-        assert!(evidence(&r).detail.contains("not hash computation"));
+        assert_eq!(evidence(&r).label, "20 input and answer pairs");
+        assert_eq!(examples(&r).len(), 20);
+        let one = crate::registry::find_rung("L1.R0.echo-1").unwrap();
+        assert_eq!(examples(&one)[0].input_hex, "cb");
+        let xor = crate::registry::find_rung("L2.X512.xor-1-len512").unwrap();
+        assert_eq!(examples(&xor)[0].output_hex, "51");
+        assert_eq!(examples(&xor)[1].output_hex, "ae");
+        let copy = crate::registry::find_rung("L6.S0.cat").unwrap();
+        assert_eq!(examples(&copy)[0].output_hex, "410042");
+        assert!(evidence(&copy).detail.contains("81 strings"));
     }
     #[test]
     fn xor_milestones_change_only_identity_and_length_budget() {

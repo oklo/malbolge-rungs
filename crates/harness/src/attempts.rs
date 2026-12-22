@@ -96,6 +96,9 @@ pub struct AttemptRecord {
     /// was ever claimed", which would otherwise render identically.
     #[serde(skip_deserializing, skip_serializing_if = "Option::is_none")]
     pub observed_error: Option<String>,
+    /// Calculated locally. Retain the original score fields for historical comparisons.
+    #[serde(skip_deserializing, skip_serializing_if = "Option::is_none")]
+    pub replay: Option<Replay>,
     /// Record file path (filled at load time; never read from the JSON, but
     /// emitted as `file` in the API DTO).
     #[serde(skip_deserializing, rename = "file")]
@@ -117,6 +120,59 @@ pub struct BestCandidate {
 pub struct ObservedScore {
     pub correct_cases: u32,
     pub total_cases: u32,
+}
+
+#[derive(Clone, Debug, Serialize)]
+pub struct Replay {
+    pub source_bytes: usize,
+    pub over_limit: bool,
+    pub halted: usize,
+    pub cases: usize,
+    pub correct_prefix: Vec<usize>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub rejected: Option<String>,
+}
+
+fn replay(rung: &crate::Rung, program: &[u8], result: &crate::VerifyOutcome) -> Replay {
+    use classic_malbolge::{ClassicMalbolgeError, ClassicMalbolgeExecutor, NativeClassicBackend};
+    // Run just the loader to distinguish a source the machine cannot load
+    // from a valid program which fails on every input.
+    let mut limits = crate::verify::limits_for(rung);
+    limits.max_steps = 0;
+    let rejected = match NativeClassicBackend.execute(program, &[], &limits) {
+        Err(ClassicMalbolgeError::ProgramTooLarge { actual, limit }) => Some(format!(
+            "Over the size limit ({actual} bytes, {limit} allowed)"
+        )),
+        Err(ClassicMalbolgeError::InvalidSource { .. }) => Some("Invalid source".into()),
+        _ => None,
+    };
+    let mut replay = Replay {
+        source_bytes: program.len(),
+        over_limit: program.len() as u64 > limits.max_program_len,
+        halted: 0,
+        cases: 0,
+        correct_prefix: Vec::new(),
+        rejected,
+    };
+    if rung.sweeps_first_byte() && rung.output_bytes > 1 {
+        replay.correct_prefix.resize(rung.output_bytes as usize, 0);
+    }
+    for case in result.epochs.iter().flat_map(|e| &e.cases) {
+        replay.cases += 1;
+        if case.status != "Halted" {
+            continue;
+        }
+        replay.halted += 1;
+        if let Some(got) = &case.observed_hex {
+            for (i, count) in replay.correct_prefix.iter_mut().enumerate() {
+                if !got.starts_with(&case.expected_hex[..2 * (i + 1)]) {
+                    break;
+                }
+                *count += 1;
+            }
+        }
+    }
+    replay
 }
 
 /// Reduce a complete verifier outcome to the score an attempt record claims.
@@ -165,7 +221,9 @@ fn observe_candidate(rung: &crate::types::Rung, program: &[u8]) -> Option<Observ
 pub fn attach_observed(records: &mut [AttemptRecord]) {
     let root = PathBuf::from(REPO_ROOT);
     for rec in records.iter_mut() {
-        let Some(cand) = &rec.best_candidate else { continue };
+        let Some(cand) = &rec.best_candidate else {
+            continue;
+        };
         let Some(rung) = find_rung(&rec.rung_id) else {
             rec.observed_error = Some(format!("rung {} is not in the registry", rec.rung_id));
             continue;
@@ -184,7 +242,9 @@ pub fn attach_observed(records: &mut [AttemptRecord]) {
                 continue;
             }
         };
-        rec.observed = observe_candidate(&rung, &program);
+        let result = verify_rung(&rung, &program, rung.required_epochs());
+        rec.observed = summarize_outcome(rung.sweeps_first_byte(), &result);
+        rec.replay = Some(replay(&rung, &program, &result));
     }
 }
 
@@ -354,7 +414,9 @@ fn validate_record(root: &Path, rec: &AttemptRecord, strictness: Strictness) -> 
     // is kept.
     for prior in &rec.builds_on {
         if prior.starts_with('/') || prior.contains("..") {
-            problems.push(format!("builds_on {prior:?} is absolute or contains traversal"));
+            problems.push(format!(
+                "builds_on {prior:?} is absolute or contains traversal"
+            ));
         }
     }
     if strictness == Strictness::Fresh {
@@ -386,8 +448,8 @@ fn validate_record(root: &Path, rec: &AttemptRecord, strictness: Strictness) -> 
                     // must reproduce on the current contract, full stop —
                     // otherwise a hostile bundle could publish an arbitrary
                     // number by omitting or staling its digest.
-                    let same_contract = rec.rung_digest.is_some()
-                        && rec.rung_digest == rung_digest(&rec.rung_id);
+                    let same_contract =
+                        rec.rung_digest.is_some() && rec.rung_digest == rung_digest(&rec.rung_id);
                     match observe_candidate(rung, &program) {
                         None => problems.push("native VM returned no epochs".to_string()),
                         Some(observed) => {
@@ -443,7 +505,8 @@ pub fn submit_attempt(record_path: &Path) -> Result<bool> {
     }
     let rec_file =
         crate::fspath::open_hardened(&rec_canon).map_err(|e| anyhow::anyhow!("record {e}"))?;
-    let text = read_capped(rec_file, MAX_BUNDLE_BYTES).map_err(|e| anyhow::anyhow!("record {e}"))?;
+    let text =
+        read_capped(rec_file, MAX_BUNDLE_BYTES).map_err(|e| anyhow::anyhow!("record {e}"))?;
     let mut rec: AttemptRecord = serde_json::from_str(&text)
         .with_context(|| format!("{} is not a valid attempt record", record_path.display()))?;
     rec.path = rec_canon
@@ -477,14 +540,16 @@ pub fn submit_attempt(record_path: &Path) -> Result<bool> {
 
     let report_text = match &rec.report {
         Some(r) => {
-            let f = crate::fspath::open_within_repo(&root, r).map_err(|e| anyhow::anyhow!("report {e}"))?;
+            let f = crate::fspath::open_within_repo(&root, r)
+                .map_err(|e| anyhow::anyhow!("report {e}"))?;
             Some(read_capped(f, MAX_BUNDLE_BYTES).map_err(|e| anyhow::anyhow!("report {r}: {e}"))?)
         }
         None => None,
     };
     let mut artifacts = serde_json::Map::new();
     for a in &rec.artifacts {
-        let f = crate::fspath::open_within_repo(&root, a).map_err(|e| anyhow::anyhow!("artifact {e}"))?;
+        let f = crate::fspath::open_within_repo(&root, a)
+            .map_err(|e| anyhow::anyhow!("artifact {e}"))?;
         let content =
             read_capped(f, MAX_BUNDLE_BYTES).map_err(|e| anyhow::anyhow!("artifact {a}: {e}"))?;
         artifacts.insert(a.clone(), serde_json::Value::String(content));
@@ -529,10 +594,16 @@ fn read_capped(file: std::fs::File, max_bytes: u64) -> Result<String> {
     use std::io::Read as _;
     let meta = file.metadata().context("stat")?;
     if meta.len() > max_bytes {
-        anyhow::bail!("file is {} bytes, over the {}-byte limit", meta.len(), max_bytes);
+        anyhow::bail!(
+            "file is {} bytes, over the {}-byte limit",
+            meta.len(),
+            max_bytes
+        );
     }
     let mut s = String::new();
-    file.take(max_bytes + 1).read_to_string(&mut s).context("read")?;
+    file.take(max_bytes + 1)
+        .read_to_string(&mut s)
+        .context("read")?;
     if s.len() as u64 > max_bytes {
         anyhow::bail!("file exceeds the {}-byte limit", max_bytes);
     }
@@ -549,9 +620,7 @@ mod tests {
         // claim to epoch 0 (0/1 or 1/1), making an honest 251/256 impossible to
         // encode even though site generation later aggregated it correctly.
         let root = PathBuf::from(REPO_ROOT);
-        let record_path = root.join(
-            "docs/attempts/2026-08-12-codex-xor-1-len4096.json",
-        );
+        let record_path = root.join("docs/attempts/2026-08-12-codex-xor-1-len4096.json");
         let text = std::fs::read_to_string(record_path).unwrap();
         let rec: AttemptRecord = serde_json::from_str(&text).unwrap();
         let problems = validate_record(&root, &rec, Strictness::Fresh);
@@ -559,10 +628,7 @@ mod tests {
         assert_eq!(
             observe_candidate(
                 &find_rung(&rec.rung_id).unwrap(),
-                &std::fs::read(
-                    root.join(&rec.best_candidate.as_ref().unwrap().program)
-                )
-                .unwrap(),
+                &std::fs::read(root.join(&rec.best_candidate.as_ref().unwrap().program)).unwrap(),
             ),
             Some(ObservedScore {
                 correct_cases: 251,

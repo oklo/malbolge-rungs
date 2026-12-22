@@ -28,7 +28,7 @@ const FEASIBILITY_SCHEMA: &str = "malbolge-rungs.feasibility.v1";
 #[derive(Parser)]
 #[command(
     name = "malbolge-rungs",
-    about = "MAL-51 rung registry + native-VM verification harness"
+    about = "List Malbolge problems, run programs and check their answers"
 )]
 struct Cli {
     #[command(subcommand)]
@@ -42,7 +42,7 @@ enum Command {
         #[command(subcommand)]
         what: RegistryCmd,
     },
-    /// Run a program once on the native VM and print the result as JSON.
+    /// Run a Malbolge program on one input and print the result as JSON.
     Execute {
         /// Path to the classic-Malbolge program.
         #[arg(long)]
@@ -51,7 +51,7 @@ enum Command {
         #[arg(long, default_value = "")]
         input_hex: String,
     },
-    /// Verify candidate program(s) against a rung on the native VM.
+    /// Check one or more programs on all required inputs for a problem.
     Verify {
         /// Rung id from the registry, e.g. L2.FM1.xor51-map4.
         #[arg(long, conflicts_with = "rung_file")]
@@ -364,20 +364,42 @@ fn registry_cmd(what: RegistryCmd) {
                 if let Some(m) = r.min_correct_cases {
                     println!("min_correct_cases: {m}");
                 }
-                println!("output_bytes:     {}", r.output_bytes);
-                println!("cases:            {}", r.cases);
+                if r.family == harness::Family::Stream
+                    && matches!(
+                        r.transform,
+                        harness::Transform::Identity | harness::Transform::Reverse
+                    )
+                {
+                    println!("output_bytes:     same as input length");
+                } else {
+                    println!("output_bytes:     {}", r.output_bytes);
+                }
+                println!("cases per group:  {}", r.cases);
                 if let (Some(lo), Some(hi)) = (r.min_input_len, r.max_input_len) {
-                    println!("input_len:        {lo}..={hi}  (drawn per case; the program is not told which)");
+                    println!("input_len:        {lo}..={hi}  (varies by test)");
                 }
                 if let Some(e) = r.min_epochs {
-                    println!("min_epochs:       {e}  (seed-derived inputs; one epoch proves nothing)");
+                    println!("min_epochs:       {e}  (groups of tests)");
                 }
                 println!("max_program_len:  {}", r.max_program_len);
                 println!("max_steps_per_case: {}", r.max_steps_per_case);
                 println!("max_output_len:   {}", r.max_output_len);
                 println!("max_memory_cells: {}", r.max_memory_cells);
-                if !r.purpose.is_empty() {
-                    println!("purpose:          {}", r.purpose);
+                if let Some(p) = harness::ladder::load_ladder()
+                    .rungs
+                    .iter()
+                    .find(|p| p.rung_id == r.id)
+                {
+                    println!("task:             {}", p.summary);
+                    println!("tests:            {}", harness::ladder::evidence(&r).detail);
+                    for ex in harness::ladder::examples(&r) {
+                        let output = if ex.output_hex.is_empty() {
+                            "(empty)"
+                        } else {
+                            &ex.output_hex
+                        };
+                        println!("example (hex):    {} -> {}", ex.input_hex, output);
+                    }
                 }
             }
             None => eprintln!("unknown rung: {rung}"),
